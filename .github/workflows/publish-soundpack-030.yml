@@ -1,0 +1,74 @@
+name: Publish verified sound pack 0.3.0 source
+on:
+  push:
+    paths: ['.github/workflows/publish-soundpack-030.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'JASPER1515a/Eyeotcco-SoundPack'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Install pinned source on main and tag the same commit
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=v0.3.0
+          name=Eopneunbyeol-SoundPack-0.3.0-source.zip
+          api="repos/$GITHUB_REPOSITORY/releases"
+          id=$(gh api --paginate "$api?per_page=100" --slurp | jq -er --arg t "$tag" 'add | map(select(.draft and .tag_name==$t)) | select(length==1) | .[0].id')
+          aid=$(gh api --paginate "$api/$id/assets?per_page=100" --slurp | jq -er --arg f "$name" 'add | map(select(.state=="uploaded" and .name==$f and .size==26169983)) | select(length==1) | .[0].id')
+          zip="$RUNNER_TEMP/$name"
+          gh api -H 'Accept: application/octet-stream' "$api/assets/$aid" > "$zip"
+          printf '%s  %s\n' '7d9243b24ee423f05256e7b9fa1a9d47b300e560152c76bfbfbbcbb2ae97c5ba' "$zip" | sha256sum -c -
+          python3 - "$zip" <<'PY'
+          from pathlib import Path, PurePosixPath
+          import os, stat, subprocess, sys, zipfile
+          def git(*args):
+              return subprocess.check_output(('git', *args))
+          root = git('rev-list', '--max-parents=0', 'HEAD').decode().splitlines()
+          with zipfile.ZipFile(sys.argv[1]) as z:
+              files = {}
+              for entry in z.infolist():
+                  path = PurePosixPath(entry.filename)
+                  if len(path.parts) < 2 or path.parts[0] != 'Eyeotcco-SoundPack':
+                      raise ValueError(entry.filename)
+                  rel = Path(*path.parts[1:])
+                  if any(p in ('.git','.github','..') for p in rel.parts) or rel in files:
+                      raise ValueError(rel)
+                  if not stat.S_ISREG(entry.external_attr >> 16):
+                      raise ValueError(entry.filename)
+                  if any(p.is_symlink() for p in (rel,*rel.parents)):
+                      raise ValueError(rel)
+                  data = z.read(entry)
+                  if rel.exists() and rel.read_bytes() != data:
+                      if str(rel) != 'README.md' or len(root) != 1 or rel.read_bytes() != git('show',root[0]+':README.md'):
+                          raise ValueError(f'Source path has independent changes: {rel}')
+                  files[rel] = data
+              if len(files) != 18:
+                  raise ValueError('Unexpected source entry count')
+              for rel, data in files.items():
+                  rel.parent.mkdir(parents=True, exist_ok=True)
+                  rel.write_bytes(data)
+              subprocess.run(['git','add','--',*[str(f) for f in files]],check=True)
+          PY
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publish independent sound pack 0.3.0 source'
+          fi
+          next=$(git rev-parse HEAD)
+          if git show-ref --verify --quiet "refs/tags/$tag"; then
+            test "$(git rev-parse "refs/tags/$tag^{commit}")" = "$next"
+          else
+            git update-ref "refs/tags/$tag" "$next" ''
+          fi
+          git push --atomic origin "$next:refs/heads/main" "refs/tags/$tag:refs/tags/$tag"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$next"
+          test "$(git ls-remote origin "refs/tags/$tag" | cut -f1)" = "$(git rev-parse "refs/tags/$tag")"
+          printf 'Published %s at `%s`.\n' "$tag" "$next" >> "$GITHUB_STEP_SUMMARY"
