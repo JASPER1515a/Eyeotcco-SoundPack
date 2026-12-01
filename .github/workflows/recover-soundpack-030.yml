@@ -1,0 +1,67 @@
+name: Restore exact sound pack installer ZIP
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/recover-soundpack-030.yml']
+permissions:
+  contents: write
+concurrency:
+  group: recover-soundpack-030
+  cancel-in-progress: false
+jobs:
+  recover:
+    if: github.repository == 'JASPER1515a/Eyeotcco-SoundPack'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Recover the original installer from the verified source archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY/releases"
+          id=$(gh api --paginate "$api?per_page=100" --slurp | jq -er 'add | map(select(.draft and .tag_name=="v0.3.0")) | select(length==1) | .[0].id')
+          source=Eopneunbyeol-SoundPack-0.3.0-source.zip
+          file=Eopneunbyeol-SoundPack-0.3.0.zip
+          hash=57f5cac4375bae4c2a5acb5259da598d65781615c5bc2f430f5164269e3fbed0
+          all_assets() { gh api --paginate "$api/$id/assets?per_page=100" --slurp | jq -c 'add'; }
+          src=$(all_assets | jq -er --arg f "$source" 'map(select(.state=="uploaded" and .name==$f and .size==26169983)) | select(length==1) | .[0].id')
+          gh api -H 'Accept: application/octet-stream' "$api/assets/$src" > "$source"
+          printf '%s  %s\n' 7d9243b24ee423f05256e7b9fa1a9d47b300e560152c76bfbfbbcbb2ae97c5ba "$source" | sha256sum -c -
+          python3 - "$source" "$file" <<'PY'
+          import base64, json, pathlib, sys, zlib
+          source = pathlib.Path(sys.argv[1]).read_bytes()
+          plan = json.loads(zlib.decompress(base64.b64decode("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")))
+          with pathlib.Path(sys.argv[2]).open("wb") as output:
+              for part in plan:
+                  if isinstance(part, str):
+                      output.write(base64.b64decode(part))
+                  else:
+                      start, size = part
+                      output.write(source[start:start + size])
+          PY
+          test "$(stat -c %s "$file")" = 26117062
+          printf '%s  %s\n' "$hash" "$file" | sha256sum -c -
+          unzip -tq "$file"
+          # Only remove the empty starter left by a failed upload. Preserve uploaded bytes.
+          lookup() { all_assets | jq -ce --arg f "$file" 'map(select(.name==$f)) | select(length<=1) | .[0] // {}'; }
+          row=$(lookup)
+          aid=$(jq -r '.id // empty' <<<"$row")
+          if test -n "$aid"; then
+            row=$(gh api "$api/assets/$aid")
+            if jq -e --arg f "$file" '.name==$f and .state=="starter" and .size==0 and .digest==null' <<<"$row" >/dev/null; then
+              gh api -X DELETE "$api/assets/$aid"
+              aid=''
+            else
+              jq -e --arg f "$file" --arg h "sha256:$hash" '.name==$f and .state=="uploaded" and .size==26117062 and .digest==$h' <<<"$row" >/dev/null || { echo 'An existing asset has unexpected contents. It was preserved.' >&2; exit 1; }
+            fi
+          fi
+          if test -z "$aid"; then
+            endpoint="https://uploads.github.com/repos/$GITHUB_REPOSITORY/releases/$id/assets?name=$file"
+            curl -fsS -H "Authorization: Bearer $GH_TOKEN" -H 'Content-Type: application/zip' --data-binary "@$file" "$endpoint" >/dev/null
+          fi
+          aid=$(lookup | jq -er --arg h "sha256:$hash" 'select(.state=="uploaded" and .size==26117062 and .digest==$h) | .id')
+          gh api -H 'Accept: application/octet-stream' "$api/assets/$aid" > verify.zip
+          printf '%s  verify.zip\n' "$hash" | sha256sum -c -
+          printf -- '- `%s` — 26,117,062 bytes — SHA-256 `%s`\n' "$file" "$hash" >> "$GITHUB_STEP_SUMMARY"
