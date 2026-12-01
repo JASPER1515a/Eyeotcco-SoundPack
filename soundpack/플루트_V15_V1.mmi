@@ -1,0 +1,11 @@
+[mml-score]
+version=1
+title=플루트 · 슬러 중 V15에서 V1로 전환
+time=4/4
+tempo=0T120
+mml-track=MML@v15cv1l16.&c+v5&c8&c32v1&c+v3&c8&c32v1&c+&c8&c32,,;
+name=플루트 (모바일)
+program=1029
+songProgram=-1
+panpot=64
+visible=true

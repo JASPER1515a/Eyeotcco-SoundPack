@@ -1,0 +1,1113 @@
+{
+  "source": "Mabinogi Mobile Windows native instrument AudioClips. Pitched sample assignments informed by the 2026-11-01 boundary report (EarlGreyPie) and waveform comparisons. Directed flute and piano samples from game recordings. Preview build.",
+  "engineer": "Eopneunbyeol",
+  "instruments": [
+    {
+      "program": 0,
+      "regions": [
+        {
+          "wav": "LuteA2.wav",
+          "root": 21,
+          "keys": [
+            12,
+            15
+          ]
+        },
+        {
+          "wav": "LuteA2.wav",
+          "root": 33,
+          "keys": [
+            16,
+            27
+          ]
+        },
+        {
+          "wav": "LuteA2.wav",
+          "root": 45,
+          "keys": [
+            28,
+            51
+          ]
+        },
+        {
+          "wav": "LuteA3.wav",
+          "root": 57,
+          "keys": [
+            52,
+            63
+          ]
+        },
+        {
+          "wav": "LuteA4.wav",
+          "root": 69,
+          "keys": [
+            64,
+            76
+          ]
+        },
+        {
+          "wav": "LuteA5.wav",
+          "root": 81,
+          "keys": [
+            77,
+            100
+          ]
+        },
+        {
+          "wav": "LuteA5.wav",
+          "root": 93,
+          "keys": [
+            101,
+            112
+          ]
+        },
+        {
+          "wav": "LuteA5.wav",
+          "root": 105,
+          "keys": [
+            113,
+            119
+          ]
+        }
+      ]
+    },
+    {
+      "program": 2,
+      "regions": [
+        {
+          "wav": "MandolinA2.wav",
+          "root": 21,
+          "keys": [
+            12,
+            15
+          ]
+        },
+        {
+          "wav": "MandolinA2.wav",
+          "root": 33,
+          "keys": [
+            16,
+            27
+          ]
+        },
+        {
+          "wav": "MandolinA2.wav",
+          "root": 45,
+          "keys": [
+            28,
+            51
+          ]
+        },
+        {
+          "wav": "MandolinA3.wav",
+          "root": 57,
+          "keys": [
+            52,
+            63
+          ]
+        },
+        {
+          "wav": "MandolinA4.wav",
+          "root": 69,
+          "keys": [
+            64,
+            76
+          ]
+        },
+        {
+          "wav": "MandolinA5.wav",
+          "root": 81,
+          "keys": [
+            77,
+            100
+          ]
+        },
+        {
+          "wav": "MandolinA5.wav",
+          "root": 93,
+          "keys": [
+            101,
+            112
+          ]
+        },
+        {
+          "wav": "MandolinA5.wav",
+          "root": 105,
+          "keys": [
+            113,
+            119
+          ]
+        }
+      ]
+    },
+    {
+      "program": 5,
+      "regions": [
+        {
+          "wav": "FluteA3.wav",
+          "root": 21,
+          "keys": [
+            12,
+            15
+          ]
+        },
+        {
+          "wav": "FluteA3.wav",
+          "root": 33,
+          "keys": [
+            16,
+            27
+          ]
+        },
+        {
+          "wav": "FluteA3.wav",
+          "root": 45,
+          "keys": [
+            28,
+            39
+          ]
+        },
+        {
+          "wav": "FluteA3.wav",
+          "root": 57,
+          "keys": [
+            40,
+            59
+          ]
+        },
+        {
+          "wav": "FluteA4.wav",
+          "root": 69,
+          "keys": [
+            60,
+            74
+          ]
+        },
+        {
+          "wav": "FluteA5.wav",
+          "root": 81,
+          "keys": [
+            75,
+            86
+          ]
+        },
+        {
+          "wav": "FluteA6.wav",
+          "root": 93,
+          "keys": [
+            87,
+            100
+          ]
+        },
+        {
+          "wav": "FluteA6.wav",
+          "root": 105,
+          "keys": [
+            101,
+            112
+          ]
+        },
+        {
+          "wav": "FluteA6.wav",
+          "root": 117,
+          "keys": [
+            113,
+            119
+          ]
+        }
+      ],
+      "gain_db": -2.48
+    },
+    {
+      "program": 6,
+      "regions": [
+        {
+          "wav": "ChalumeauC2.wav",
+          "root": 12,
+          "keys": [
+            12,
+            15
+          ]
+        },
+        {
+          "wav": "ChalumeauC2.wav",
+          "root": 24,
+          "keys": [
+            16,
+            27
+          ]
+        },
+        {
+          "wav": "ChalumeauC2.wav",
+          "root": 36,
+          "keys": [
+            28,
+            39
+          ]
+        },
+        {
+          "wav": "ChalumeauC2.wav",
+          "root": 48,
+          "keys": [
+            40,
+            54
+          ]
+        },
+        {
+          "wav": "ChalumeauC3.wav",
+          "root": 60,
+          "keys": [
+            55,
+            68
+          ]
+        },
+        {
+          "wav": "ChalumeauC4.wav",
+          "root": 72,
+          "keys": [
+            69,
+            81
+          ]
+        },
+        {
+          "wav": "ChalumeauC5.wav",
+          "root": 84,
+          "keys": [
+            82,
+            100
+          ]
+        },
+        {
+          "wav": "ChalumeauC5.wav",
+          "root": 96,
+          "keys": [
+            101,
+            112
+          ]
+        },
+        {
+          "wav": "ChalumeauC5.wav",
+          "root": 108,
+          "keys": [
+            113,
+            119
+          ]
+        }
+      ]
+    },
+    {
+      "program": 21,
+      "regions": [
+        {
+          "wav": "PianoA2.wav",
+          "root": 21,
+          "keys": [
+            12,
+            15
+          ]
+        },
+        {
+          "wav": "PianoA2.wav",
+          "root": 33,
+          "keys": [
+            16,
+            27
+          ]
+        },
+        {
+          "wav": "PianoA2.wav",
+          "root": 45,
+          "keys": [
+            28,
+            51
+          ]
+        },
+        {
+          "wav": "PianoA3.wav",
+          "root": 57,
+          "keys": [
+            52,
+            63
+          ]
+        },
+        {
+          "wav": "PianoA4.wav",
+          "root": 69,
+          "keys": [
+            64,
+            76
+          ]
+        },
+        {
+          "wav": "PianoA5.wav",
+          "root": 81,
+          "keys": [
+            77,
+            88
+          ]
+        },
+        {
+          "wav": "PianoA6.wav",
+          "root": 93,
+          "keys": [
+            89,
+            100
+          ]
+        },
+        {
+          "wav": "PianoA6.wav",
+          "root": 105,
+          "keys": [
+            101,
+            112
+          ]
+        },
+        {
+          "wav": "PianoA6.wav",
+          "root": 117,
+          "keys": [
+            113,
+            119
+          ]
+        }
+      ],
+      "gain_db": 2.43
+    },
+    {
+      "program": 22,
+      "regions": [
+        {
+          "wav": "ViolinG3.wav",
+          "root": 31,
+          "keys": [
+            12,
+            15
+          ]
+        },
+        {
+          "wav": "ViolinG3.wav",
+          "root": 43,
+          "keys": [
+            16,
+            27
+          ]
+        },
+        {
+          "wav": "ViolinG3.wav",
+          "root": 55,
+          "keys": [
+            28,
+            59
+          ]
+        },
+        {
+          "wav": "ViolinD4.wav",
+          "root": 62,
+          "keys": [
+            60,
+            65
+          ]
+        },
+        {
+          "wav": "ViolinA4.wav",
+          "root": 69,
+          "keys": [
+            66,
+            72
+          ]
+        },
+        {
+          "wav": "ViolinE5.wav",
+          "root": 76,
+          "keys": [
+            73,
+            100
+          ]
+        },
+        {
+          "wav": "ViolinE5.wav",
+          "root": 88,
+          "keys": [
+            101,
+            112
+          ]
+        },
+        {
+          "wav": "ViolinE5.wav",
+          "root": 100,
+          "keys": [
+            113,
+            119
+          ]
+        }
+      ]
+    },
+    {
+      "program": 24,
+      "regions": [
+        {
+          "wav": "HarpA2.wav",
+          "root": 21,
+          "keys": [
+            12,
+            15
+          ]
+        },
+        {
+          "wav": "HarpA2.wav",
+          "root": 33,
+          "keys": [
+            16,
+            27
+          ]
+        },
+        {
+          "wav": "HarpA2.wav",
+          "root": 45,
+          "keys": [
+            28,
+            51
+          ]
+        },
+        {
+          "wav": "HarpA3.wav",
+          "root": 57,
+          "keys": [
+            52,
+            63
+          ]
+        },
+        {
+          "wav": "HarpA4.wav",
+          "root": 69,
+          "keys": [
+            64,
+            76
+          ]
+        },
+        {
+          "wav": "HarpA5.wav",
+          "root": 81,
+          "keys": [
+            77,
+            88
+          ]
+        },
+        {
+          "wav": "HarpA6.wav",
+          "root": 93,
+          "keys": [
+            89,
+            100
+          ]
+        },
+        {
+          "wav": "HarpA6.wav",
+          "root": 105,
+          "keys": [
+            101,
+            112
+          ]
+        },
+        {
+          "wav": "HarpA6.wav",
+          "root": 117,
+          "keys": [
+            113,
+            119
+          ]
+        }
+      ]
+    },
+    {
+      "program": 29,
+      "regions": [
+        {
+          "wav": "MusicBoxA2.wav",
+          "root": 21,
+          "keys": [
+            12,
+            15
+          ]
+        },
+        {
+          "wav": "MusicBoxA2.wav",
+          "root": 33,
+          "keys": [
+            16,
+            27
+          ]
+        },
+        {
+          "wav": "MusicBoxA2.wav",
+          "root": 45,
+          "keys": [
+            28,
+            51
+          ]
+        },
+        {
+          "wav": "MusicBoxA3.wav",
+          "root": 57,
+          "keys": [
+            52,
+            64
+          ]
+        },
+        {
+          "wav": "MusicBoxA4.wav",
+          "root": 69,
+          "keys": [
+            65,
+            78
+          ]
+        },
+        {
+          "wav": "MusicBoxA5.wav",
+          "root": 81,
+          "keys": [
+            79,
+            88
+          ]
+        },
+        {
+          "wav": "MusicBoxA6.wav",
+          "root": 93,
+          "keys": [
+            89,
+            100
+          ]
+        },
+        {
+          "wav": "MusicBoxA6.wav",
+          "root": 105,
+          "keys": [
+            101,
+            112
+          ]
+        },
+        {
+          "wav": "MusicBoxA6.wav",
+          "root": 117,
+          "keys": [
+            113,
+            119
+          ]
+        }
+      ]
+    },
+    {
+      "program": 40,
+      "regions": [
+        {
+          "wav": "GuitarA2.wav",
+          "root": 21,
+          "keys": [
+            12,
+            15
+          ]
+        },
+        {
+          "wav": "GuitarA2.wav",
+          "root": 33,
+          "keys": [
+            16,
+            27
+          ]
+        },
+        {
+          "wav": "GuitarA2.wav",
+          "root": 45,
+          "keys": [
+            28,
+            51
+          ]
+        },
+        {
+          "wav": "GuitarA3.wav",
+          "root": 57,
+          "keys": [
+            52,
+            63
+          ]
+        },
+        {
+          "wav": "GuitarA4.wav",
+          "root": 69,
+          "keys": [
+            64,
+            76
+          ]
+        },
+        {
+          "wav": "GuitarA5.wav",
+          "root": 81,
+          "keys": [
+            77,
+            88
+          ]
+        },
+        {
+          "wav": "GuitarA6.wav",
+          "root": 93,
+          "keys": [
+            89,
+            100
+          ]
+        },
+        {
+          "wav": "GuitarA6.wav",
+          "root": 105,
+          "keys": [
+            101,
+            112
+          ]
+        },
+        {
+          "wav": "GuitarA6.wav",
+          "root": 117,
+          "keys": [
+            113,
+            119
+          ]
+        }
+      ]
+    },
+    {
+      "program": 41,
+      "regions": [
+        {
+          "wav": "HarmonicaA2.wav",
+          "root": 21,
+          "keys": [
+            12,
+            15
+          ]
+        },
+        {
+          "wav": "HarmonicaA2.wav",
+          "root": 33,
+          "keys": [
+            16,
+            27
+          ]
+        },
+        {
+          "wav": "HarmonicaA2.wav",
+          "root": 45,
+          "keys": [
+            28,
+            51
+          ]
+        },
+        {
+          "wav": "HarmonicaA3.wav",
+          "root": 57,
+          "keys": [
+            52,
+            63
+          ]
+        },
+        {
+          "wav": "HarmonicaA4.wav",
+          "root": 69,
+          "keys": [
+            64,
+            76
+          ]
+        },
+        {
+          "wav": "HarmonicaA5.wav",
+          "root": 81,
+          "keys": [
+            77,
+            88
+          ]
+        },
+        {
+          "wav": "HarmonicaA6.wav",
+          "root": 93,
+          "keys": [
+            89,
+            100
+          ]
+        },
+        {
+          "wav": "HarmonicaA6.wav",
+          "root": 105,
+          "keys": [
+            101,
+            112
+          ]
+        },
+        {
+          "wav": "HarmonicaA6.wav",
+          "root": 117,
+          "keys": [
+            113,
+            119
+          ]
+        }
+      ]
+    },
+    {
+      "program": 42,
+      "regions": [
+        {
+          "wav": "NyaaD5.wav",
+          "root": 14,
+          "keys": [
+            12,
+            18
+          ]
+        },
+        {
+          "wav": "NyaaG5.wav",
+          "root": 19,
+          "keys": [
+            19,
+            20
+          ]
+        },
+        {
+          "wav": "NyaaD5.wav",
+          "root": 26,
+          "keys": [
+            21,
+            30
+          ]
+        },
+        {
+          "wav": "NyaaG5.wav",
+          "root": 31,
+          "keys": [
+            31,
+            32
+          ]
+        },
+        {
+          "wav": "NyaaD5.wav",
+          "root": 38,
+          "keys": [
+            33,
+            42
+          ]
+        },
+        {
+          "wav": "NyaaG5.wav",
+          "root": 43,
+          "keys": [
+            43,
+            44
+          ]
+        },
+        {
+          "wav": "NyaaD5.wav",
+          "root": 50,
+          "keys": [
+            45,
+            54
+          ]
+        },
+        {
+          "wav": "NyaaG5.wav",
+          "root": 55,
+          "keys": [
+            55,
+            56
+          ]
+        },
+        {
+          "wav": "NyaaD5.wav",
+          "root": 62,
+          "keys": [
+            57,
+            66
+          ]
+        },
+        {
+          "wav": "NyaaG5.wav",
+          "root": 67,
+          "keys": [
+            67,
+            68
+          ]
+        },
+        {
+          "wav": "NyaaD5.wav",
+          "root": 74,
+          "keys": [
+            69,
+            78
+          ]
+        },
+        {
+          "wav": "NyaaG5.wav",
+          "root": 79,
+          "keys": [
+            79,
+            82
+          ]
+        },
+        {
+          "wav": "NyaaB5.wav",
+          "root": 83,
+          "keys": [
+            83,
+            100
+          ]
+        },
+        {
+          "wav": "NyaaB5.wav",
+          "root": 95,
+          "keys": [
+            101,
+            112
+          ]
+        },
+        {
+          "wav": "NyaaB5.wav",
+          "root": 107,
+          "keys": [
+            113,
+            119
+          ]
+        }
+      ]
+    },
+    {
+      "program": 43,
+      "regions": [
+        {
+          "wav": "GramophoneA2.wav",
+          "root": 21,
+          "keys": [
+            12,
+            15
+          ]
+        },
+        {
+          "wav": "GramophoneA2.wav",
+          "root": 33,
+          "keys": [
+            16,
+            27
+          ]
+        },
+        {
+          "wav": "GramophoneA2.wav",
+          "root": 45,
+          "keys": [
+            28,
+            51
+          ]
+        },
+        {
+          "wav": "GramophoneA3.wav",
+          "root": 57,
+          "keys": [
+            52,
+            64
+          ]
+        },
+        {
+          "wav": "GramophoneA4.wav",
+          "root": 69,
+          "keys": [
+            65,
+            78
+          ]
+        },
+        {
+          "wav": "GramophoneA5.wav",
+          "root": 81,
+          "keys": [
+            79,
+            88
+          ]
+        },
+        {
+          "wav": "GramophoneA6.wav",
+          "root": 93,
+          "keys": [
+            89,
+            100
+          ]
+        },
+        {
+          "wav": "GramophoneA6.wav",
+          "root": 105,
+          "keys": [
+            101,
+            112
+          ]
+        },
+        {
+          "wav": "GramophoneA6.wav",
+          "root": 117,
+          "keys": [
+            113,
+            119
+          ]
+        }
+      ]
+    },
+    {
+      "program": 66,
+      "regions": [
+        {
+          "wav": "BigDrumA1_d.wav",
+          "root": 60,
+          "keys": [
+            60,
+            60
+          ]
+        },
+        {
+          "wav": "BigDrumA1_a.wav",
+          "root": 61,
+          "keys": [
+            61,
+            61
+          ]
+        },
+        {
+          "wav": "BigDrumA1_b.wav",
+          "root": 62,
+          "keys": [
+            62,
+            62
+          ]
+        },
+        {
+          "wav": "BigDrumA1_c.wav",
+          "root": 63,
+          "keys": [
+            63,
+            63
+          ]
+        }
+      ]
+    },
+    {
+      "program": 68,
+      "regions": [
+        {
+          "wav": "CymbalsA1_b.wav",
+          "root": 60,
+          "keys": [
+            60,
+            60
+          ]
+        },
+        {
+          "wav": "CymbalsA1_a.wav",
+          "root": 61,
+          "keys": [
+            61,
+            61
+          ]
+        },
+        {
+          "wav": "CymbalsA1_c.wav",
+          "root": 62,
+          "keys": [
+            62,
+            62
+          ]
+        },
+        {
+          "wav": "CymbalsA1_d.wav",
+          "root": 63,
+          "keys": [
+            63,
+            63
+          ]
+        }
+      ]
+    },
+    {
+      "program": 77,
+      "regions": [
+        {
+          "wav": "XylophoneA2.wav",
+          "root": 21,
+          "keys": [
+            12,
+            15
+          ]
+        },
+        {
+          "wav": "XylophoneA2.wav",
+          "root": 33,
+          "keys": [
+            16,
+            27
+          ]
+        },
+        {
+          "wav": "XylophoneA2.wav",
+          "root": 45,
+          "keys": [
+            28,
+            51
+          ]
+        },
+        {
+          "wav": "XylophoneA3.wav",
+          "root": 57,
+          "keys": [
+            52,
+            64
+          ]
+        },
+        {
+          "wav": "XylophoneA4.wav",
+          "root": 69,
+          "keys": [
+            65,
+            78
+          ]
+        },
+        {
+          "wav": "XylophoneA5.wav",
+          "root": 81,
+          "keys": [
+            79,
+            100
+          ]
+        },
+        {
+          "wav": "XylophoneA5.wav",
+          "root": 93,
+          "keys": [
+            101,
+            112
+          ]
+        },
+        {
+          "wav": "XylophoneA5.wav",
+          "root": 105,
+          "keys": [
+            113,
+            119
+          ]
+        }
+      ]
+    }
+  ],
+  "unassigned": [
+    {
+      "wav": "LuteA6.wav",
+      "root": 93
+    },
+    {
+      "wav": "MandolinA6.wav",
+      "root": 93
+    },
+    {
+      "wav": "XylophoneA6.wav",
+      "root": 93
+    }
+  ]
+}

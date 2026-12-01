@@ -1,0 +1,6448 @@
+{
+  "version": "0.2.0",
+  "bankName": "Eopneunbyeol Recorded Sound Pack",
+  "sha256": "8daa497b0e63ecf1fbc997df6b7650b3c550dc87172ee35ee0360051fa1756ac",
+  "sources": {
+    "flute": {
+      "file": "flute-game-01.wav",
+      "sha256": "8c6cbdef0c2230bc13142da8bdef8bdbe267c82f39fc5dc9f1195a9814b3e970",
+      "frames": 11520000,
+      "sampleRate": 48000,
+      "channels": 2
+    },
+    "piano": {
+      "file": "manual-piano-01.wav",
+      "sha256": "462c179e03f723bcbea054ea9913c2b14ee4959cdfe2b51a8f109fe39f39ef74",
+      "frames": 5044320,
+      "sampleRate": 48000,
+      "channels": 2
+    },
+    "held-flute": {
+      "file": "Game_Flute_V15_V1_slur.wav",
+      "sha256": "4c7dae5d49978d67c892b15bc12654062f5232d0af141027cc1cadfed5de4ce6",
+      "frames": 104808,
+      "sampleRate": 48000,
+      "channels": 2
+    }
+  },
+  "waves": [
+    {
+      "index": 0,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 12,
+      "keyRange": [
+        12,
+        12
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3516851,
+        3548005
+      ],
+      "sourceChannel": 0,
+      "frames": 31154,
+      "pcmSha256": "17e96eef08821515f4e4a42093a5c55d13dd36bcd962785b6b050fc98060961f",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 1,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 13,
+      "keyRange": [
+        13,
+        13
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3552796,
+        3583901
+      ],
+      "sourceChannel": 0,
+      "frames": 31105,
+      "pcmSha256": "2bbd6c74b64c2c4f9c0890dcba22d241fd66a996fe022ba7b2016851c32276a6",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 2,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 14,
+      "keyRange": [
+        14,
+        14
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3589292,
+        3619740
+      ],
+      "sourceChannel": 0,
+      "frames": 30448,
+      "pcmSha256": "c5a7dab992fd066856ebc9a144b52e70f9a32bee86920a699990abdffc6d7b15",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 3,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 15,
+      "keyRange": [
+        15,
+        15
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3625034,
+        3656549
+      ],
+      "sourceChannel": 0,
+      "frames": 31515,
+      "pcmSha256": "3a78b877c348381906821e8a739223558a4fc653422280acf532456ff63d9540",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 4,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 16,
+      "keyRange": [
+        16,
+        16
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3660350,
+        3691416
+      ],
+      "sourceChannel": 0,
+      "frames": 31066,
+      "pcmSha256": "caab92732b53c981665cb9d919d74e59b9b4b1d847ed75fd7b674eab86facc04",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 5,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 17,
+      "keyRange": [
+        17,
+        17
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3695861,
+        3728284
+      ],
+      "sourceChannel": 0,
+      "frames": 32423,
+      "pcmSha256": "6ffe3620638d7066b5f626d973721aa69f0c1b46c0515eca5ad75a724d5ebea7",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 6,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 18,
+      "keyRange": [
+        18,
+        18
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3732719,
+        3763098
+      ],
+      "sourceChannel": 0,
+      "frames": 30379,
+      "pcmSha256": "30a16638df3d29fc8b921a522cd3d71f434c16a64141637d2177b8fb4f761c8d",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 7,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 19,
+      "keyRange": [
+        19,
+        19
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3768509,
+        3799964
+      ],
+      "sourceChannel": 0,
+      "frames": 31455,
+      "pcmSha256": "08956cfeafb991a340679b7cb860a9a45d410c9d54f3a8f76cf14b9217f2f66f",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 8,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 20,
+      "keyRange": [
+        20,
+        20
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3804522,
+        3836829
+      ],
+      "sourceChannel": 0,
+      "frames": 32307,
+      "pcmSha256": "33f94417619c30528c5a6df5437f27fad5c4e435406dad8e81e4c62c90336787",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 9,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 21,
+      "keyRange": [
+        21,
+        21
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3841532,
+        3873629
+      ],
+      "sourceChannel": 0,
+      "frames": 32097,
+      "pcmSha256": "dbb28ee5e17569e6578b7ae7109450e6f225a9cbfbbbdd2ff89a5c357c307a40",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 10,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 22,
+      "keyRange": [
+        22,
+        22
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3877372,
+        3908445
+      ],
+      "sourceChannel": 0,
+      "frames": 31073,
+      "pcmSha256": "3bd623e679d21ed38f6a301d913a62b94468c1dc57c9b29fbeb9f7447d67a09b",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 11,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 23,
+      "keyRange": [
+        23,
+        23
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3913813,
+        3943267
+      ],
+      "sourceChannel": 0,
+      "frames": 29454,
+      "pcmSha256": "1356852682d6fdb4b73099b429e35caf5c95d2445fb9ada761e1176805ebaf2d",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 12,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 24,
+      "keyRange": [
+        24,
+        24
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3947914,
+        3977108
+      ],
+      "sourceChannel": 0,
+      "frames": 29194,
+      "pcmSha256": "8d55501ac42767a3c28ac44a707ecb9cf6b34afbc3f4491aa4160d24d578b2d5",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 13,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 25,
+      "keyRange": [
+        25,
+        25
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3983848,
+        4015968
+      ],
+      "sourceChannel": 0,
+      "frames": 32120,
+      "pcmSha256": "043bd101798baab6738fdc4cda58299e1aad282a0aed268f551fa93204d640c9",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 14,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 26,
+      "keyRange": [
+        26,
+        26
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4019833,
+        4050838
+      ],
+      "sourceChannel": 0,
+      "frames": 31005,
+      "pcmSha256": "a127ab1df6dff5ce73bc39229a76c01477d6b9cbe2de8689d86b2cbebeb9f37c",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 15,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 27,
+      "keyRange": [
+        27,
+        27
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4056355,
+        4087645
+      ],
+      "sourceChannel": 0,
+      "frames": 31290,
+      "pcmSha256": "f398992a5b3c4a7b22118f36b261a4eb0f93ae36ec933620d5f13d1d8bc03292",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 16,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 28,
+      "keyRange": [
+        28,
+        28
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4092174,
+        4123544
+      ],
+      "sourceChannel": 0,
+      "frames": 31370,
+      "pcmSha256": "2e127d0c929bc3be4a00804fa174eea2dd9c3f05dfe1279d223a38da6aa8f2cf",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 17,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 29,
+      "keyRange": [
+        29,
+        29
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4128400,
+        4159388
+      ],
+      "sourceChannel": 0,
+      "frames": 30988,
+      "pcmSha256": "c2510dfad5a430d774f6178e22b3b7fdbd19a1794553e8513795f1607b6e30cc",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 18,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 30,
+      "keyRange": [
+        30,
+        30
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4164174,
+        4195228
+      ],
+      "sourceChannel": 0,
+      "frames": 31054,
+      "pcmSha256": "58eb80a2f2783688af24098c341237384333735054d90e9cd6e35da30092eb1e",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 19,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 31,
+      "keyRange": [
+        31,
+        31
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4199672,
+        4232086
+      ],
+      "sourceChannel": 0,
+      "frames": 32414,
+      "pcmSha256": "ec43dae395b8b30985f23c10518d07337008953631a193f7efa75fe188830c5a",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 20,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 32,
+      "keyRange": [
+        32,
+        32
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4236572,
+        4267869
+      ],
+      "sourceChannel": 0,
+      "frames": 31297,
+      "pcmSha256": "36450fc9cb287d2a7c9979852f56b1b9f8c286f061eaf8a2774eb356e0d32fac",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 21,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 33,
+      "keyRange": [
+        33,
+        33
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4273310,
+        4303709
+      ],
+      "sourceChannel": 0,
+      "frames": 30399,
+      "pcmSha256": "5170999c03df83fe6df7ef508692613e48160b8717518be4551ec8674d5bd233",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 22,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 34,
+      "keyRange": [
+        34,
+        34
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4308459,
+        4339549
+      ],
+      "sourceChannel": 0,
+      "frames": 31090,
+      "pcmSha256": "b519fece9aa8f0cfe3738f77c164bc46d72f4cfb356495f3d6b9f28325eeba6b",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 23,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 35,
+      "keyRange": [
+        35,
+        35
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4344952,
+        4375439
+      ],
+      "sourceChannel": 0,
+      "frames": 30487,
+      "pcmSha256": "82bb4e4b01ccab17ae0397d6e3aa7d3203cbeb83130c50ce368bc459dac69b57",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 24,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 36,
+      "keyRange": [
+        36,
+        36
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4379892,
+        4412256
+      ],
+      "sourceChannel": 0,
+      "frames": 32364,
+      "pcmSha256": "349d4414ec92d16e3206715e712a4c2e545934911b5a496dce27778548f5c576",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 25,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 37,
+      "keyRange": [
+        37,
+        37
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4416120,
+        4448093
+      ],
+      "sourceChannel": 0,
+      "frames": 31973,
+      "pcmSha256": "42b19c11d0bc8269bb3eddf019b7d0db4ebee5c5f8ef095f6fb6e6a0d10a6ecb",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 26,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 38,
+      "keyRange": [
+        38,
+        38
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4452468,
+        4483936
+      ],
+      "sourceChannel": 0,
+      "frames": 31468,
+      "pcmSha256": "cd6cb2b4d1714a9853fbbbda89ef5584fbbe29177e4053e1ad476d85714b0e02",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 27,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 39,
+      "keyRange": [
+        39,
+        39
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4488288,
+        4520807
+      ],
+      "sourceChannel": 0,
+      "frames": 32519,
+      "pcmSha256": "6ba85ae67bfc8ed9c31fefdb8c88a8a0d091017fe6b2593d19c97c9e69945342",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 28,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 40,
+      "keyRange": [
+        40,
+        40
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4524241,
+        4556648
+      ],
+      "sourceChannel": 0,
+      "frames": 32407,
+      "pcmSha256": "fa84648cdc4f4197b89e4b04eb1e27d999c8e17a08fd82e5638334ee739451c0",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 29,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 41,
+      "keyRange": [
+        41,
+        41
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4561650,
+        4591512
+      ],
+      "sourceChannel": 0,
+      "frames": 29862,
+      "pcmSha256": "511d91237d60977eabef16f2dd34ed6d7e833f2692da1d110795d03b60e1820f",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 30,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 42,
+      "keyRange": [
+        42,
+        42
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4596227,
+        4629341
+      ],
+      "sourceChannel": 0,
+      "frames": 33114,
+      "pcmSha256": "3cd7e7f58a638faedc9b10c70f3710a6259cef1a112aa16268fe8707aea0e565",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 31,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 43,
+      "keyRange": [
+        43,
+        43
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4633152,
+        4664218
+      ],
+      "sourceChannel": 0,
+      "frames": 31066,
+      "pcmSha256": "0445ce64a0e14f22ee05dec8fbe1daa6c97a63b1dea2fdfe9e1c42d555605410",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 32,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 44,
+      "keyRange": [
+        44,
+        44
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4668847,
+        4700060
+      ],
+      "sourceChannel": 0,
+      "frames": 31213,
+      "pcmSha256": "d10ad68aa48196cefefebcf5b5321e1de1d7739ede83a3e9c5349834b816634a",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 33,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 45,
+      "keyRange": [
+        45,
+        45
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4704644,
+        4735899
+      ],
+      "sourceChannel": 0,
+      "frames": 31255,
+      "pcmSha256": "8de7720e19753e879233c8891420b60eef25f187935facf93e0eddf0615f2afd",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 34,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 46,
+      "keyRange": [
+        46,
+        46
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4740407,
+        4771740
+      ],
+      "sourceChannel": 0,
+      "frames": 31333,
+      "pcmSha256": "7fec91335fab053f699fc56608fd4c85bf2f363f6bb4f02bb34c2dadee1d559a",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 35,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 47,
+      "keyRange": [
+        47,
+        47
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4777415,
+        4808550
+      ],
+      "sourceChannel": 0,
+      "frames": 31135,
+      "pcmSha256": "e57b09274d1cc080f06ee3de0f15e523fa98c5d50e8b2d9bbffb0689af3321c8",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 36,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 48,
+      "keyRange": [
+        48,
+        48
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4813924,
+        4844441
+      ],
+      "sourceChannel": 0,
+      "frames": 30517,
+      "pcmSha256": "7b6fa13a4e01c9ac68c53e6b8ec843b9a26892a4f148914c62dde97a3c1797f9",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 37,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 49,
+      "keyRange": [
+        49,
+        49
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4848752,
+        4881245
+      ],
+      "sourceChannel": 0,
+      "frames": 32493,
+      "pcmSha256": "086f11d9f133e637829636717d1a009276d48be18d6ca3b66ca987e4755acc2e",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 38,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 50,
+      "keyRange": [
+        50,
+        50
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4885566,
+        4916125
+      ],
+      "sourceChannel": 0,
+      "frames": 30559,
+      "pcmSha256": "7e188765a049bc7d9056b5c17eac5be33b6665b8f3740f9458d2eab5943b2d68",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 39,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 51,
+      "keyRange": [
+        51,
+        51
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4921396,
+        4951958
+      ],
+      "sourceChannel": 0,
+      "frames": 30562,
+      "pcmSha256": "9485e72d7badb256ca7fb747ab0396bbd41f0b048d2c5ab9417ac1122712b339",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 40,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 52,
+      "keyRange": [
+        52,
+        52
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4957225,
+        4987804
+      ],
+      "sourceChannel": 0,
+      "frames": 30579,
+      "pcmSha256": "080a1f8af8f3d1d06ac00aedc432d559bcc703038455dcb83ee6c808262c7729",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 41,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 53,
+      "keyRange": [
+        53,
+        53
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4993092,
+        5024605
+      ],
+      "sourceChannel": 0,
+      "frames": 31513,
+      "pcmSha256": "0437a0563f95ce5fdd18f7b9f7ced3f95988b0f59bded29d3bc7c923f1da212e",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 42,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 54,
+      "keyRange": [
+        54,
+        54
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5028251,
+        5059480
+      ],
+      "sourceChannel": 0,
+      "frames": 31229,
+      "pcmSha256": "63d9417959ff8e47c3a278697cfe24757bbb2b98c093c1ce998ac121f8227e15",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 43,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 55,
+      "keyRange": [
+        55,
+        55
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5065023,
+        5096343
+      ],
+      "sourceChannel": 0,
+      "frames": 31320,
+      "pcmSha256": "427283ddfed655544d2b3baba1135952fe3fa6c3a6df632633e8b4c27e85b2dc",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 44,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 56,
+      "keyRange": [
+        56,
+        56
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5100760,
+        5131164
+      ],
+      "sourceChannel": 0,
+      "frames": 30404,
+      "pcmSha256": "247a1757d6d36474d43b697849c7bf1ed19163f7c2012c49a0f5bedd7a51dd12",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 45,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 57,
+      "keyRange": [
+        57,
+        57
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5136486,
+        5167965
+      ],
+      "sourceChannel": 0,
+      "frames": 31479,
+      "pcmSha256": "a6e0785bea3ce8245b12fb888d9ae212447bc25f3b2a59406b4199561aa763b3",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 46,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 58,
+      "keyRange": [
+        58,
+        58
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5172328,
+        5203868
+      ],
+      "sourceChannel": 0,
+      "frames": 31540,
+      "pcmSha256": "4fab365ef06f337513014b040548b87fce8c69b24a229f5b807b68e6e6512c5a",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 47,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 59,
+      "keyRange": [
+        59,
+        59
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5208453,
+        5239704
+      ],
+      "sourceChannel": 0,
+      "frames": 31251,
+      "pcmSha256": "909bd648af48d7482097c5fca3936270189670aaa779917b18757e55499e36a9",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 48,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 60,
+      "keyRange": [
+        60,
+        60
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5244136,
+        5275548
+      ],
+      "sourceChannel": 0,
+      "frames": 31412,
+      "pcmSha256": "ec97273a53c6eb71e6cf217b331abc1a9a6e11b952b3930b07d65166b5939d26",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 49,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 61,
+      "keyRange": [
+        61,
+        61
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5280013,
+        5310364
+      ],
+      "sourceChannel": 0,
+      "frames": 30351,
+      "pcmSha256": "a0e5776a5651b30b914da196b779d363585b1885db0ff764a9c20d8f8738a41b",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 50,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 62,
+      "keyRange": [
+        62,
+        62
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5316131,
+        5347165
+      ],
+      "sourceChannel": 0,
+      "frames": 31034,
+      "pcmSha256": "19946fc5c8f962d26e0cf22e018261e4ac326cd571e8d8d040c1f2d86c09fdf5",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 51,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 63,
+      "keyRange": [
+        63,
+        63
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5351799,
+        5384031
+      ],
+      "sourceChannel": 0,
+      "frames": 32232,
+      "pcmSha256": "85d34cbc286ce049bbfe8cca46a0df619824e28e603d363e457d6bb8880bf507",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 52,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 64,
+      "keyRange": [
+        64,
+        64
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5388749,
+        5418908
+      ],
+      "sourceChannel": 0,
+      "frames": 30159,
+      "pcmSha256": "b88c7e985a747d01186ed2fba69012e716e21e2571a7cad3370d6b82caf9637e",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 53,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 65,
+      "keyRange": [
+        65,
+        65
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5424259,
+        5454748
+      ],
+      "sourceChannel": 0,
+      "frames": 30489,
+      "pcmSha256": "4b95715c9a50559edb916c4232544724b688a553f62daa95b24d8ea7a1702241",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 54,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 66,
+      "keyRange": [
+        66,
+        66
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5460059,
+        5490588
+      ],
+      "sourceChannel": 0,
+      "frames": 30529,
+      "pcmSha256": "43b5028d9355baff4f6d61971d244e40a3ad116526a44c587543cf983dd7360b",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 55,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 67,
+      "keyRange": [
+        67,
+        67
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5496855,
+        5527393
+      ],
+      "sourceChannel": 0,
+      "frames": 30538,
+      "pcmSha256": "5d54df7a13aacc2c850d6d7a509b2c1fbecb087af8c8b89130120f82469510bb",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 56,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 68,
+      "keyRange": [
+        68,
+        68
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5531770,
+        5564257
+      ],
+      "sourceChannel": 0,
+      "frames": 32487,
+      "pcmSha256": "aa3d9366b260e4ad6aac468008f9e4e28263945ed9c1fa156fcc8168750550b1",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 57,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 69,
+      "keyRange": [
+        69,
+        69
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5568831,
+        5599132
+      ],
+      "sourceChannel": 0,
+      "frames": 30301,
+      "pcmSha256": "98dda5518631b82941161be4d3949d099b12d5bc118f60714f8e9d0c1ada516f",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 58,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 70,
+      "keyRange": [
+        70,
+        70
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5604533,
+        5635943
+      ],
+      "sourceChannel": 0,
+      "frames": 31410,
+      "pcmSha256": "f8bda709dd937b72e10b9edf21f37b29392188f45fb68a5137a0514776ee3c67",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 59,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 71,
+      "keyRange": [
+        71,
+        71
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5640482,
+        5671836
+      ],
+      "sourceChannel": 0,
+      "frames": 31354,
+      "pcmSha256": "76eef31f757605e11c539bd1449c38e64d2e0274afe895dcee9d5989c82e07af",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 60,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 72,
+      "keyRange": [
+        72,
+        72
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5676433,
+        5708644
+      ],
+      "sourceChannel": 0,
+      "frames": 32211,
+      "pcmSha256": "f19073601207585893b458c0fccfecb3d577a84200c53d9449325a2c2b612d7c",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 61,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 73,
+      "keyRange": [
+        73,
+        73
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5712076,
+        5744479
+      ],
+      "sourceChannel": 0,
+      "frames": 32403,
+      "pcmSha256": "7fea76b1c585a838e2614edfa50cbf14cd5d3843aadeb70b93139d1ee5b1c5e5",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 62,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 74,
+      "keyRange": [
+        74,
+        74
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5748922,
+        5780378
+      ],
+      "sourceChannel": 0,
+      "frames": 31456,
+      "pcmSha256": "00f3ae43b19733c7f32fe634e10cc87b8f0e2836dba0b8faffefbff055bf0ca1",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 63,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 75,
+      "keyRange": [
+        75,
+        75
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5784714,
+        5816164
+      ],
+      "sourceChannel": 0,
+      "frames": 31450,
+      "pcmSha256": "9a106567cfd436c66dd0ea9eea46f6bb9b5675588ca780097e9942522db11aa2",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 64,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 76,
+      "keyRange": [
+        76,
+        76
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5821510,
+        5852007
+      ],
+      "sourceChannel": 0,
+      "frames": 30497,
+      "pcmSha256": "e913f0a48085bf6d141f3f8bd78dafa58f17c7de95f0191d98083ee8b5464e52",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 65,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 77,
+      "keyRange": [
+        77,
+        77
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5857323,
+        5887839
+      ],
+      "sourceChannel": 0,
+      "frames": 30516,
+      "pcmSha256": "2e048646d335f230391726128b7e34bc5001bde562011cc57ca692c30b44540f",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 66,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 78,
+      "keyRange": [
+        78,
+        78
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5893045,
+        5923740
+      ],
+      "sourceChannel": 0,
+      "frames": 30695,
+      "pcmSha256": "0d70485692fbd3cb7d61a0ca49c42ef64c2f056a969a0c931e1f861952d7cfbc",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 67,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 79,
+      "keyRange": [
+        79,
+        79
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5930036,
+        5959579
+      ],
+      "sourceChannel": 0,
+      "frames": 29543,
+      "pcmSha256": "80d7927bd177fefe4b946011d59dc0b5843e09187a582f2b8fbe2ea4ef4d4650",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 68,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 80,
+      "keyRange": [
+        80,
+        80
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5964224,
+        5995421
+      ],
+      "sourceChannel": 0,
+      "frames": 31197,
+      "pcmSha256": "4fd9530cfb8064a6453812992ae81c4f77b45b7156ee9e6c7492b8a551ee7aab",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 69,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 81,
+      "keyRange": [
+        81,
+        81
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6000660,
+        6032230
+      ],
+      "sourceChannel": 0,
+      "frames": 31570,
+      "pcmSha256": "f7debf006723378722d8a17937cf9c61358d07c15f3b05d855f9a50b10dc5895",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 70,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 82,
+      "keyRange": [
+        82,
+        82
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6036355,
+        6068125
+      ],
+      "sourceChannel": 0,
+      "frames": 31770,
+      "pcmSha256": "9b27c580d0ffddae543d8df0ef16fe702347f6d12ecd7a2b08fdc4f8c9494946",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 71,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 83,
+      "keyRange": [
+        83,
+        83
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6072787,
+        6102941
+      ],
+      "sourceChannel": 0,
+      "frames": 30154,
+      "pcmSha256": "fdedec3c96874150b9d887d061a0c397d28b709aa2faa2eaed9a8400db6a5bb6",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 72,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 84,
+      "keyRange": [
+        84,
+        84
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6108327,
+        6139804
+      ],
+      "sourceChannel": 0,
+      "frames": 31477,
+      "pcmSha256": "54d4db7f2e3e3603c1e21e91d66326e55877e024769678972db7beb52187de38",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 73,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 85,
+      "keyRange": [
+        85,
+        85
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6146106,
+        6176668
+      ],
+      "sourceChannel": 0,
+      "frames": 30562,
+      "pcmSha256": "6de923ebc04561b73d4ed3b1da612fd04b19e6501b25bf2be07580019fdcd776",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 74,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 86,
+      "keyRange": [
+        86,
+        86
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6181180,
+        6212446
+      ],
+      "sourceChannel": 0,
+      "frames": 31266,
+      "pcmSha256": "d2e98103720eb4ee4c39d398d427580901aecb6a54deee363d6ae13eb386c9c3",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 75,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 87,
+      "keyRange": [
+        87,
+        87
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6217258,
+        6248286
+      ],
+      "sourceChannel": 0,
+      "frames": 31028,
+      "pcmSha256": "804129ba6522f51e5a766999c324136f83c2913f10fcb157cf29e1b08f18288f",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 76,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 88,
+      "keyRange": [
+        88,
+        88
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6252912,
+        6283164
+      ],
+      "sourceChannel": 0,
+      "frames": 30252,
+      "pcmSha256": "e51f46de8d36c8dfe974a047c559f55361d5bc217c155a4ffcaefc6cf87b4196",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 77,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 89,
+      "keyRange": [
+        89,
+        89
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6289533,
+        6320028
+      ],
+      "sourceChannel": 0,
+      "frames": 30495,
+      "pcmSha256": "2fd8b0d7d1c13487646d6380e306351c4623b1ed83859e1e83ffc09640355c65",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 78,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 90,
+      "keyRange": [
+        90,
+        90
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6324698,
+        6354843
+      ],
+      "sourceChannel": 0,
+      "frames": 30145,
+      "pcmSha256": "5a2270da4b9155d589da9084e50c05e354cc857d1c674744eddf031eaad23209",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 79,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 91,
+      "keyRange": [
+        91,
+        91
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6360293,
+        6390685
+      ],
+      "sourceChannel": 0,
+      "frames": 30392,
+      "pcmSha256": "1f1c3d843ffad18762824a8ad5c5f28229197d7dea8bffb34e052358a9dcad16",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 80,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 92,
+      "keyRange": [
+        92,
+        92
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6395983,
+        6427548
+      ],
+      "sourceChannel": 0,
+      "frames": 31565,
+      "pcmSha256": "3704d2b4a270bc814adc5d15d37eb92d0556c412a28c29d903b5d971844b3ceb",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 81,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 93,
+      "keyRange": [
+        93,
+        93
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6432296,
+        6463388
+      ],
+      "sourceChannel": 0,
+      "frames": 31092,
+      "pcmSha256": "fb653c700bdf8f245cf308acd9672c582849ef36626365c81263884f29e089f3",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 82,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 94,
+      "keyRange": [
+        94,
+        94
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6468769,
+        6499227
+      ],
+      "sourceChannel": 0,
+      "frames": 30458,
+      "pcmSha256": "136e7e9c3e39f5601a4f73d1c86ac430ee84f087ba23176611244ce20e6796ac",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 83,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 95,
+      "keyRange": [
+        95,
+        95
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6503674,
+        6536090
+      ],
+      "sourceChannel": 0,
+      "frames": 32416,
+      "pcmSha256": "f998548809e6e2ead0a052550bc5a9d985c8abbc47fa49ca7827991365c31344",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 84,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 96,
+      "keyRange": [
+        96,
+        96
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6540487,
+        6571932
+      ],
+      "sourceChannel": 0,
+      "frames": 31445,
+      "pcmSha256": "a03d16f08971821c0bdee7bb4b1c894422c999000ed80b738f330e6a28ba3fbc",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 85,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 97,
+      "keyRange": [
+        97,
+        97
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6576543,
+        6607714
+      ],
+      "sourceChannel": 0,
+      "frames": 31171,
+      "pcmSha256": "d0626de11b3190a97186f7c156a9e28cca8dc106ec5dbbe7afee6317fc799d56",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 86,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 98,
+      "keyRange": [
+        98,
+        98
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6613013,
+        6643612
+      ],
+      "sourceChannel": 0,
+      "frames": 30599,
+      "pcmSha256": "e2eca2caba4cafc22804b38bfabe1366603a345f90251e278b5dbaa9117bf146",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 87,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 99,
+      "keyRange": [
+        99,
+        99
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6647992,
+        6679394
+      ],
+      "sourceChannel": 0,
+      "frames": 31402,
+      "pcmSha256": "9cf7840bfe59dcfc302ba9f86ba5bba60b0838d4d6e323f3edd31d44f79aa2fd",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 88,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 100,
+      "keyRange": [
+        100,
+        100
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6684736,
+        6716257
+      ],
+      "sourceChannel": 0,
+      "frames": 31521,
+      "pcmSha256": "ac8f5a1e2903065a68625e20c71808b6c19746b03f451386f8e4e37c8339c482",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 89,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 101,
+      "keyRange": [
+        101,
+        101
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6720854,
+        6752102
+      ],
+      "sourceChannel": 0,
+      "frames": 31248,
+      "pcmSha256": "65d8f561751bdff4e17f47c712f418215c461be3f8c09add661f051f7691cb87",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 90,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 102,
+      "keyRange": [
+        102,
+        102
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6757331,
+        6787942
+      ],
+      "sourceChannel": 0,
+      "frames": 30611,
+      "pcmSha256": "4442fe63ef648a32e237e6fe161c45dd22ef238f8dbd060d90d528dc18b30ac5",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 91,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 103,
+      "keyRange": [
+        103,
+        103
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6793256,
+        6823835
+      ],
+      "sourceChannel": 0,
+      "frames": 30579,
+      "pcmSha256": "91e9603fff33ca2505709ab95aee2f10aaac4b141fa11aadef913527c0e617c6",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 92,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 104,
+      "keyRange": [
+        104,
+        104
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6829205,
+        6856604
+      ],
+      "sourceChannel": 0,
+      "frames": 27399,
+      "pcmSha256": "61933d0ce3d211b7acb845f3fcf2e29fc3dc4b8e5ac9ae3cd60589d9ae74e9ce",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 93,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 105,
+      "keyRange": [
+        105,
+        105
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6864121,
+        6894491
+      ],
+      "sourceChannel": 0,
+      "frames": 30370,
+      "pcmSha256": "4928db163f48685afa43f25c8564c148c1669f5ae7c53e0528c115c831f086a2",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 94,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 1,
+      "key": 106,
+      "keyRange": [
+        106,
+        106
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6900236,
+        6932325
+      ],
+      "sourceChannel": 0,
+      "frames": 32089,
+      "pcmSha256": "605e9d5564bb9179cca311d18a742845129bd4d29f9a66ad4f79a80ef200ade5",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 95,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 107,
+      "keyRange": [
+        107,
+        107
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7033148,
+        7063450
+      ],
+      "sourceChannel": 0,
+      "frames": 30302,
+      "pcmSha256": "230681f56913bae0cb45895146a95f00554674f73d7ae71b54b4ff1f84bd1f25",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 96,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 106,
+      "keyRange": [
+        106,
+        106
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7068987,
+        7099291
+      ],
+      "sourceChannel": 0,
+      "frames": 30304,
+      "pcmSha256": "d81e4c277d24f503320f7892260cd725944718cdcd380aa6e172848e9a35fad7",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 97,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 105,
+      "keyRange": [
+        105,
+        105
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7104708,
+        7136154
+      ],
+      "sourceChannel": 0,
+      "frames": 31446,
+      "pcmSha256": "1f1271e22bf8850c7ee4c3ca405aa9ac7e1919b27206ece3e3209836887a79e3",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 98,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 104,
+      "keyRange": [
+        104,
+        104
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7140872,
+        7172967
+      ],
+      "sourceChannel": 0,
+      "frames": 32095,
+      "pcmSha256": "198cc98cead64b8e1732262fba7dbfb3c6af926000ce3346a5a9cc32f1045156",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 99,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 103,
+      "keyRange": [
+        103,
+        103
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7176617,
+        7207836
+      ],
+      "sourceChannel": 0,
+      "frames": 31219,
+      "pcmSha256": "a078ff2d8d0bb450c35f0c5dab6874189b15a06155b18f1e99b71186c4c4ac2e",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 100,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 102,
+      "keyRange": [
+        102,
+        102
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7213051,
+        7243676
+      ],
+      "sourceChannel": 0,
+      "frames": 30625,
+      "pcmSha256": "f37f1e3a75b7c5a5b6f6ae12812af6f13f98011805f5557e8abf9fac5467f0b1",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 101,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 101,
+      "keyRange": [
+        101,
+        101
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7248400,
+        7279516
+      ],
+      "sourceChannel": 0,
+      "frames": 31116,
+      "pcmSha256": "d3e227066824cb9b6856260d6ad838f38a18d32cdbb414c411b278b4a3d57486",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 102,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 100,
+      "keyRange": [
+        100,
+        100
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7284699,
+        7315353
+      ],
+      "sourceChannel": 0,
+      "frames": 30654,
+      "pcmSha256": "be0ff0fe94fc05d764439e11002062f8c31ac71ff0a323a3ea471ffb93ab8b98",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 103,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 99,
+      "keyRange": [
+        99,
+        99
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7320513,
+        7352220
+      ],
+      "sourceChannel": 0,
+      "frames": 31707,
+      "pcmSha256": "9da1b604eef8faa09c20060afe81132beebc7b76d947eed41869c5aa0127ff98",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 104,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 98,
+      "keyRange": [
+        98,
+        98
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7356588,
+        7388059
+      ],
+      "sourceChannel": 0,
+      "frames": 31471,
+      "pcmSha256": "aa141b4d68537aaf0741eeef08fe6c6147f49aed37620fdc69139388f3309c5a",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 105,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 97,
+      "keyRange": [
+        97,
+        97
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7392631,
+        7424867
+      ],
+      "sourceChannel": 0,
+      "frames": 32236,
+      "pcmSha256": "0503126f06109afe62729b8465ea021764b9aa4f4c7c5eba7ffa3a6352e6c57d",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 106,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 96,
+      "keyRange": [
+        96,
+        96
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7429423,
+        7459740
+      ],
+      "sourceChannel": 0,
+      "frames": 30317,
+      "pcmSha256": "29a4d835834fb5142dead82b9cc71f56c000bc54a41970484c69f7c33110121e",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 107,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 95,
+      "keyRange": [
+        95,
+        95
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7465343,
+        7496548
+      ],
+      "sourceChannel": 0,
+      "frames": 31205,
+      "pcmSha256": "6dc13b0a391507fed649fe65e711de2658d54638b9667c20d3d041a66f6e85c6",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 108,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 94,
+      "keyRange": [
+        94,
+        94
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7501897,
+        7532445
+      ],
+      "sourceChannel": 0,
+      "frames": 30548,
+      "pcmSha256": "b4ab839c8c3aaa01a009ed0fbe2f1d452fc3bbcad8c000b07a870d4bd2ebac24",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 109,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 93,
+      "keyRange": [
+        93,
+        93
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7537961,
+        7567260
+      ],
+      "sourceChannel": 0,
+      "frames": 29299,
+      "pcmSha256": "ca2679d482063af0fde0c2a2f811e1512dc70b6687c3d72d9926ec6f5b608df8",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 110,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 92,
+      "keyRange": [
+        92,
+        92
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7572464,
+        7604062
+      ],
+      "sourceChannel": 0,
+      "frames": 31598,
+      "pcmSha256": "0f2279d88c769a71936881232eac61bf8c0ae35ee2f0ddc6d16e6d8f997077d4",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 111,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 91,
+      "keyRange": [
+        91,
+        91
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7607608,
+        7640925
+      ],
+      "sourceChannel": 0,
+      "frames": 33317,
+      "pcmSha256": "67817ed501ad2349cccb0d9f16104e2710b9f919df6658951e386957f55388c5",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 112,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 90,
+      "keyRange": [
+        90,
+        90
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7644448,
+        7675805
+      ],
+      "sourceChannel": 0,
+      "frames": 31357,
+      "pcmSha256": "a2ca103eaf2a3d6cc4843f3b683afd5e6e46a5fefe760c774a6358eba9c107ff",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 113,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 89,
+      "keyRange": [
+        89,
+        89
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7680285,
+        7711644
+      ],
+      "sourceChannel": 0,
+      "frames": 31359,
+      "pcmSha256": "ac14c08fad977421134ebaf79f783ebbacff63eaf952e51ca352be0a77b60772",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 114,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 88,
+      "keyRange": [
+        88,
+        88
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7716080,
+        7747484
+      ],
+      "sourceChannel": 0,
+      "frames": 31404,
+      "pcmSha256": "8c8918c417adc49fac401e67c8ff1ed9338dc06a6633f878bfd7b0fca4c9b2d3",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 115,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 87,
+      "keyRange": [
+        87,
+        87
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7751982,
+        7783268
+      ],
+      "sourceChannel": 0,
+      "frames": 31286,
+      "pcmSha256": "895a67465a003f0a136f6e9944d7f1293e4562294fca2416b7ba2e1c9caf21e4",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 116,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 86,
+      "keyRange": [
+        86,
+        86
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7788602,
+        7820125
+      ],
+      "sourceChannel": 0,
+      "frames": 31523,
+      "pcmSha256": "cf1d2fd529c3395f467520847c6a257b44db4014b728a5d9f2a1e5ea1de6c545",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 117,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 85,
+      "keyRange": [
+        85,
+        85
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7825411,
+        7855004
+      ],
+      "sourceChannel": 0,
+      "frames": 29593,
+      "pcmSha256": "1ff78e525886cb826b4df534f6afc1c07abdfa5e2cc52dfb00cb63571b0bd561",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 118,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 84,
+      "keyRange": [
+        84,
+        84
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7860539,
+        7889819
+      ],
+      "sourceChannel": 0,
+      "frames": 29280,
+      "pcmSha256": "7a0b82f90e6752c94fceec8583e74b4037b7ed81d1f800a08bd774b42f999a77",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 119,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 83,
+      "keyRange": [
+        83,
+        83
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7896477,
+        7927708
+      ],
+      "sourceChannel": 0,
+      "frames": 31231,
+      "pcmSha256": "7f0910d84682662e9f763d551e9cd50f3f56200d59d6add64da3c44efb168d61",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 120,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 82,
+      "keyRange": [
+        82,
+        82
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7933185,
+        7963548
+      ],
+      "sourceChannel": 0,
+      "frames": 30363,
+      "pcmSha256": "bd53c95fed112f65a5b08d91e16158fba5afad31f62200817f815bef317b7f83",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 121,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 81,
+      "keyRange": [
+        81,
+        81
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7969046,
+        7999386
+      ],
+      "sourceChannel": 0,
+      "frames": 30340,
+      "pcmSha256": "9f516918f16eac5348625af1a8caa5891a1d868fbbd12754af103576a2cbe3e9",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 122,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 80,
+      "keyRange": [
+        80,
+        80
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8004709,
+        8034204
+      ],
+      "sourceChannel": 0,
+      "frames": 29495,
+      "pcmSha256": "841d046ab489287c5a48d6555290cabf130c90d5bfe7adb4846532258526e497",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 123,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 79,
+      "keyRange": [
+        79,
+        79
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8039733,
+        8073055
+      ],
+      "sourceChannel": 0,
+      "frames": 33322,
+      "pcmSha256": "e32632d122c7b55597e1cf6c3cf4435c028347ea472910aa85525300909cb41c",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 124,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 78,
+      "keyRange": [
+        78,
+        78
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8075478,
+        8107932
+      ],
+      "sourceChannel": 0,
+      "frames": 32454,
+      "pcmSha256": "241b4b75368e728cd7c12cee178fe417208f82c1cf669e6180e23c7cf0bb6ab4",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 125,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 77,
+      "keyRange": [
+        77,
+        77
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8112459,
+        8143772
+      ],
+      "sourceChannel": 0,
+      "frames": 31313,
+      "pcmSha256": "f6e67b03c79d88787dc1e9eca12e9839075e9e2f17367325b4bd4c59229a30db",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 126,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 76,
+      "keyRange": [
+        76,
+        76
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8148156,
+        8179612
+      ],
+      "sourceChannel": 0,
+      "frames": 31456,
+      "pcmSha256": "d7842a5aaa9582c8d391051e534cb1e3e99542297b2d49b436dacd58434e3dfd",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 127,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 75,
+      "keyRange": [
+        75,
+        75
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8184732,
+        8216422
+      ],
+      "sourceChannel": 0,
+      "frames": 31690,
+      "pcmSha256": "9b5ecf1299c146a8f04d48512aca4a0a229fd2eaf3eb7ffe55d14f472dd1c808",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 128,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 74,
+      "keyRange": [
+        74,
+        74
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8221665,
+        8251292
+      ],
+      "sourceChannel": 0,
+      "frames": 29627,
+      "pcmSha256": "dc833d33437697e2187918c4aea26191003e9c2428fa2fa097b8651ab6334d33",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 129,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 73,
+      "keyRange": [
+        73,
+        73
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8256893,
+        8289125
+      ],
+      "sourceChannel": 0,
+      "frames": 32232,
+      "pcmSha256": "815f686f7e817c3ce3e49f01c943772e96fb3550afa122668edfb1b3328cdf06",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 130,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 72,
+      "keyRange": [
+        72,
+        72
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8292747,
+        8323937
+      ],
+      "sourceChannel": 0,
+      "frames": 31190,
+      "pcmSha256": "3cdb2ffc78306137ab04f9e5a3f1e6f3939829ebb4157f67a8dd3f336f4a2e49",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 131,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 71,
+      "keyRange": [
+        71,
+        71
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8328594,
+        8359835
+      ],
+      "sourceChannel": 0,
+      "frames": 31241,
+      "pcmSha256": "417ab3dc94bff98e6b4d861a4b3f64379d50f86944082a828d100ff4a89aeb6c",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 132,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 70,
+      "keyRange": [
+        70,
+        70
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8365351,
+        8394652
+      ],
+      "sourceChannel": 0,
+      "frames": 29301,
+      "pcmSha256": "c484839f2e74e84eb4ed3332978eb77bf4dac1332fb7eba9afe4847ca26bcf9b",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 133,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 69,
+      "keyRange": [
+        69,
+        69
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8400210,
+        8431515
+      ],
+      "sourceChannel": 0,
+      "frames": 31305,
+      "pcmSha256": "ab8479767e07bf8ecd28bfde0051e2c89956282955d09bd6511d61a7b2357016",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 134,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 68,
+      "keyRange": [
+        68,
+        68
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8436673,
+        8467356
+      ],
+      "sourceChannel": 0,
+      "frames": 30683,
+      "pcmSha256": "22dcb34b401c5648715550d856f459fc7dc2783b6786648c43827f9f52f2884b",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 135,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 67,
+      "keyRange": [
+        67,
+        67
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8472548,
+        8504220
+      ],
+      "sourceChannel": 0,
+      "frames": 31672,
+      "pcmSha256": "ad852256a41d551f0a7e38445d30cfe3f0d9e99e0b4a3b07012bdbc10eb70d7e",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 136,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 66,
+      "keyRange": [
+        66,
+        66
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8509358,
+        8539035
+      ],
+      "sourceChannel": 0,
+      "frames": 29677,
+      "pcmSha256": "b149ba392f1dbe689dead8654ddac5d4c550c7206d124a331a1c09e37ecf3ae9",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 137,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 65,
+      "keyRange": [
+        65,
+        65
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8544624,
+        8576862
+      ],
+      "sourceChannel": 0,
+      "frames": 32238,
+      "pcmSha256": "8cbab7a9dba2234b249f4555d40b2a36e0539be0b874a7789acdcf423d01f1ae",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 138,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 64,
+      "keyRange": [
+        64,
+        64
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8581617,
+        8611740
+      ],
+      "sourceChannel": 0,
+      "frames": 30123,
+      "pcmSha256": "84f45de57556892705246d52c2b2eea2547a3bcac80f99fd268f8e275c390f30",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 139,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 63,
+      "keyRange": [
+        63,
+        63
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8617348,
+        8648604
+      ],
+      "sourceChannel": 0,
+      "frames": 31256,
+      "pcmSha256": "72f36e432093e1b87b404bbc070141708a07f28152e0909646e5774ee3c25839",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 140,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 62,
+      "keyRange": [
+        62,
+        62
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8652881,
+        8683417
+      ],
+      "sourceChannel": 0,
+      "frames": 30536,
+      "pcmSha256": "eb1cafba10d745fd6199cc1fd75e0851ce2f6ba319b93a6e6173b180cc1e857f",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 141,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 61,
+      "keyRange": [
+        61,
+        61
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8689064,
+        8720222
+      ],
+      "sourceChannel": 0,
+      "frames": 31158,
+      "pcmSha256": "d4706a1983177c19e59bf02960cd7ac0ccc1ed36ac7056a74e2488f200924c59",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 142,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 60,
+      "keyRange": [
+        60,
+        60
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8725478,
+        8755038
+      ],
+      "sourceChannel": 0,
+      "frames": 29560,
+      "pcmSha256": "2ba6c3a3490b4a3a548b5b27421454ec57346708fabb6966faf3ffcc454bd35a",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 143,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 59,
+      "keyRange": [
+        59,
+        59
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8759734,
+        8791908
+      ],
+      "sourceChannel": 0,
+      "frames": 32174,
+      "pcmSha256": "b1a1a67e825099ef1fc07e96c95d9e658e9f46d33161a86c6981d5588d3c0e6f",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 144,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 58,
+      "keyRange": [
+        58,
+        58
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8796698,
+        8827741
+      ],
+      "sourceChannel": 0,
+      "frames": 31043,
+      "pcmSha256": "c545d8c19882c8a59fdf82551106b9f71adcd8b695d4fa945e1dccc60aa4437e",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 145,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 57,
+      "keyRange": [
+        57,
+        57
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8832567,
+        8863581
+      ],
+      "sourceChannel": 0,
+      "frames": 31014,
+      "pcmSha256": "ad24d8e1624956247a8e9a3861cef35510efdcfd8f5d57fe4ef6d0eb79b63506",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 146,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 56,
+      "keyRange": [
+        56,
+        56
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8868830,
+        8899422
+      ],
+      "sourceChannel": 0,
+      "frames": 30592,
+      "pcmSha256": "a722baa91a20b76f9411665fab12e5bc75652347d25215f3b46410f891675378",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 147,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 55,
+      "keyRange": [
+        55,
+        55
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8904201,
+        8935322
+      ],
+      "sourceChannel": 0,
+      "frames": 31121,
+      "pcmSha256": "576c286d77058799e387a573c45ed164a53b612e55dee6c600faf93c0d72b128",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 148,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 54,
+      "keyRange": [
+        54,
+        54
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8940774,
+        8972125
+      ],
+      "sourceChannel": 0,
+      "frames": 31351,
+      "pcmSha256": "70193bed2e1a28f084df4864c86150a653a69248ed30639983a07acf5732e6ed",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 149,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 53,
+      "keyRange": [
+        53,
+        53
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        8976660,
+        9007965
+      ],
+      "sourceChannel": 0,
+      "frames": 31305,
+      "pcmSha256": "9610c7379fdbd95aa563b106746761d7cd643bde3e7024d3817ab69890abdcd3",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 150,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 52,
+      "keyRange": [
+        52,
+        52
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9011664,
+        9042842
+      ],
+      "sourceChannel": 0,
+      "frames": 31178,
+      "pcmSha256": "04c0dee0fbdd3b21111d26221b9702fc516423ee0c71323c2c8955fbbd256e07",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 151,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 51,
+      "keyRange": [
+        51,
+        51
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9048121,
+        9079708
+      ],
+      "sourceChannel": 0,
+      "frames": 31587,
+      "pcmSha256": "cb9ad774bc117403423d66522509f6ac5a8e5a75f3c49e17f2c708881fd8c68d",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 152,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 50,
+      "keyRange": [
+        50,
+        50
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9084212,
+        9114524
+      ],
+      "sourceChannel": 0,
+      "frames": 30312,
+      "pcmSha256": "d462f806b8af1eb7d56e8b13ce0a0b59ecc21f24cb2fea9ee46895abed44c1e3",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 153,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 49,
+      "keyRange": [
+        49,
+        49
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9120708,
+        9151387
+      ],
+      "sourceChannel": 0,
+      "frames": 30679,
+      "pcmSha256": "5b2ff6a271abe148428d36ae3faecbac84b56defe869cd8db974969f9d0a385d",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 154,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 48,
+      "keyRange": [
+        48,
+        48
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9156002,
+        9187227
+      ],
+      "sourceChannel": 0,
+      "frames": 31225,
+      "pcmSha256": "71e34f9581255e7c1d6e621bdbbbc3165c9094fdb23698576d4a7e45c9d57806",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 155,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 47,
+      "keyRange": [
+        47,
+        47
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9192880,
+        9223063
+      ],
+      "sourceChannel": 0,
+      "frames": 30183,
+      "pcmSha256": "cef23120991e7b19862b5f930e3d7d9ec2031c9821f12b48964924adede87435",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 156,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 46,
+      "keyRange": [
+        46,
+        46
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9228620,
+        9259929
+      ],
+      "sourceChannel": 0,
+      "frames": 31309,
+      "pcmSha256": "0a6884c48d48e3c8fe4ca4538d12f87727b24a1629fec4536c46b70a3eed8b11",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 157,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 45,
+      "keyRange": [
+        45,
+        45
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9264431,
+        9294743
+      ],
+      "sourceChannel": 0,
+      "frames": 30312,
+      "pcmSha256": "35fd476724e64a50df3badf0ba3529c103f2c6989b651f26c0b096bcb813d4ec",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 158,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 44,
+      "keyRange": [
+        44,
+        44
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9300120,
+        9331611
+      ],
+      "sourceChannel": 0,
+      "frames": 31491,
+      "pcmSha256": "85a8df8163ace364fa8ebc63b43b4fb58deb6dbcfa417b2dc800ba192c0b64f0",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 159,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 43,
+      "keyRange": [
+        43,
+        43
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9336969,
+        9368471
+      ],
+      "sourceChannel": 0,
+      "frames": 31502,
+      "pcmSha256": "4e30a0eea368858d4f54406b0518c8b9c8243b206e48bf81d598b024f1f9da28",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 160,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 42,
+      "keyRange": [
+        42,
+        42
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9373014,
+        9403291
+      ],
+      "sourceChannel": 0,
+      "frames": 30277,
+      "pcmSha256": "1d07fbd2188c9c5e621e6f86453a31cf11d3c31e9bcc9c69c63dcc3e0babcd56",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 161,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 41,
+      "keyRange": [
+        41,
+        41
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9408794,
+        9440103
+      ],
+      "sourceChannel": 0,
+      "frames": 31309,
+      "pcmSha256": "b028e74b0b96fb3630ee629f62a30f0f741fb7cc0d0b8e673be487938c610ef6",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 162,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 40,
+      "keyRange": [
+        40,
+        40
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9444692,
+        9474972
+      ],
+      "sourceChannel": 0,
+      "frames": 30280,
+      "pcmSha256": "87b76f1cbaf46abe3ecfa988c18718e1d79e380688ba209820cd0efc27957cd3",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 163,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 39,
+      "keyRange": [
+        39,
+        39
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9480764,
+        9511835
+      ],
+      "sourceChannel": 0,
+      "frames": 31071,
+      "pcmSha256": "f45b7591cfabc520a6b457cf09cbbdfd06c8daca687e666bedaaabcced555181",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 164,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 38,
+      "keyRange": [
+        38,
+        38
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9516610,
+        9546652
+      ],
+      "sourceChannel": 0,
+      "frames": 30042,
+      "pcmSha256": "8220b5ed459a79d8620f8f1d9264bf02959faf33e3de0818db72ea769a9428e9",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 165,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 37,
+      "keyRange": [
+        37,
+        37
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9552353,
+        9584486
+      ],
+      "sourceChannel": 0,
+      "frames": 32133,
+      "pcmSha256": "4cece06fbe50b265964e7a73355074f0ba98d60ce9a864b0622de37598152f1e",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 166,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 36,
+      "keyRange": [
+        36,
+        36
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9588230,
+        9618333
+      ],
+      "sourceChannel": 0,
+      "frames": 30103,
+      "pcmSha256": "dc5e58a91c30d2122d6decd66a629e8db41b3c24f84755c2bb302ac74cbf5007",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 167,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 35,
+      "keyRange": [
+        35,
+        35
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9623954,
+        9656206
+      ],
+      "sourceChannel": 0,
+      "frames": 32252,
+      "pcmSha256": "59e17365219770dbe590d167f4580481b38396287680038994bc2744281b07c3",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 168,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 34,
+      "keyRange": [
+        34,
+        34
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9660694,
+        9691036
+      ],
+      "sourceChannel": 0,
+      "frames": 30342,
+      "pcmSha256": "9ef78a068474bc8196a0bb57eadbcfdc7b5ce5ef4ae733ecafd81e131d8dd0d2",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 169,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 33,
+      "keyRange": [
+        33,
+        33
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9696687,
+        9727839
+      ],
+      "sourceChannel": 0,
+      "frames": 31152,
+      "pcmSha256": "4fd5bbacc7cb00cf0518fe6d65bcf7b162212669c28a67e46712a139894f38db",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 170,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 32,
+      "keyRange": [
+        32,
+        32
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9733293,
+        9764759
+      ],
+      "sourceChannel": 0,
+      "frames": 31466,
+      "pcmSha256": "30c7df7a25c3a78305839b3aa85fc725327a17b4c9aeaa22a29628c00a52ed22",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 171,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 31,
+      "keyRange": [
+        31,
+        31
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9769443,
+        9800540
+      ],
+      "sourceChannel": 0,
+      "frames": 31097,
+      "pcmSha256": "a49c3dd153354ebf179157af84ffafb3ed325373c187362ffc1b96a81ccd7b62",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 172,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 30,
+      "keyRange": [
+        30,
+        30
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9805859,
+        9836382
+      ],
+      "sourceChannel": 0,
+      "frames": 30523,
+      "pcmSha256": "a442c0a82a89911fdc065ce9de3ca204ed17577925216003d9b0b3b209f05dc7",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 173,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 29,
+      "keyRange": [
+        29,
+        29
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9841642,
+        9872270
+      ],
+      "sourceChannel": 0,
+      "frames": 30628,
+      "pcmSha256": "8008153e0c194926912deacafb8cf31cd07a5b0e989470b1dbb8278cc5d14f2c",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 174,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 28,
+      "keyRange": [
+        28,
+        28
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9877106,
+        9907099
+      ],
+      "sourceChannel": 0,
+      "frames": 29993,
+      "pcmSha256": "a9fb210be2dc55df9a2cdcddbc0eb8e10605cbc401d5082908d6b5e401150405",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 175,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 27,
+      "keyRange": [
+        27,
+        27
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9912796,
+        9944987
+      ],
+      "sourceChannel": 0,
+      "frames": 32191,
+      "pcmSha256": "5c6913e2bb919d163bdede1dbea0f9cf9ea46c7c2fa621cadbf13a4e37fadf48",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 176,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 26,
+      "keyRange": [
+        26,
+        26
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9949643,
+        9978780
+      ],
+      "sourceChannel": 0,
+      "frames": 29137,
+      "pcmSha256": "5daf2df8d9cf09dd94c186a262166174932ca74486b3c26c2e6aad8ba6942c41",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 177,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 25,
+      "keyRange": [
+        25,
+        25
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        9985111,
+        10015581
+      ],
+      "sourceChannel": 0,
+      "frames": 30470,
+      "pcmSha256": "05ce044329bc0d0e2f99caee60efb8916c19a5b50b814b76f0f720855644e5e6",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 178,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 24,
+      "keyRange": [
+        24,
+        24
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        10020961,
+        10051471
+      ],
+      "sourceChannel": 0,
+      "frames": 30510,
+      "pcmSha256": "425138587f24630d3d41ef9581fc67571cfd2f9571dc541acafceb19f254be2e",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 179,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 23,
+      "keyRange": [
+        23,
+        23
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        10056952,
+        10088285
+      ],
+      "sourceChannel": 0,
+      "frames": 31333,
+      "pcmSha256": "383d91bc68fa5c239e75977a4a47a135c4e5fd0ce1f0d0c7f8cd2ba62bd820f4",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 180,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 22,
+      "keyRange": [
+        22,
+        22
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        10091993,
+        10123162
+      ],
+      "sourceChannel": 0,
+      "frames": 31169,
+      "pcmSha256": "c45992612fea87a3d265558b2165e96fddd50936ecc853c0aee1f14507c43d38",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 181,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 21,
+      "keyRange": [
+        21,
+        21
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        10128584,
+        10159001
+      ],
+      "sourceChannel": 0,
+      "frames": 30417,
+      "pcmSha256": "b6cf6b9d71d705b97e22aa48f0439737979eeca39a8cf0183696d15732ac7f4c",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 182,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 20,
+      "keyRange": [
+        20,
+        20
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        10164313,
+        10195805
+      ],
+      "sourceChannel": 0,
+      "frames": 31492,
+      "pcmSha256": "70741edf2553b9b827af02c6bea1a02aea8f5370f150bbcde3628c344d7c84fd",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 183,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 19,
+      "keyRange": [
+        19,
+        19
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        10199535,
+        10231708
+      ],
+      "sourceChannel": 0,
+      "frames": 32173,
+      "pcmSha256": "d17c612a1cea744e8d4c4d1530540dfaefa2a69303406c680743e275beadc9ff",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 184,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 18,
+      "keyRange": [
+        18,
+        18
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        10236998,
+        10267547
+      ],
+      "sourceChannel": 0,
+      "frames": 30549,
+      "pcmSha256": "19f9ec627448aa56fcc8ae8b608836eab4d590ab39e667611275eff5e22156ca",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 185,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 17,
+      "keyRange": [
+        17,
+        17
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        10272276,
+        10303388
+      ],
+      "sourceChannel": 0,
+      "frames": 31112,
+      "pcmSha256": "57ac98e21d6269bd019dcc45fe793509ea7995b49c5d3ea5d0408fdeeddf7e1d",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 186,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 16,
+      "keyRange": [
+        16,
+        16
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        10308260,
+        10339228
+      ],
+      "sourceChannel": 0,
+      "frames": 30968,
+      "pcmSha256": "0153e21ddd4a67760763098e8f1bb80482d0e6be7d60a0e223b4e1dbdd0f8b38",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 187,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 15,
+      "keyRange": [
+        15,
+        15
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        10344778,
+        10376093
+      ],
+      "sourceChannel": 0,
+      "frames": 31315,
+      "pcmSha256": "5e3db940440272977e8454e939c45173410e8c849fa8ce9c8481b47cac71f3d4",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 188,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 14,
+      "keyRange": [
+        14,
+        14
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        10380582,
+        10410908
+      ],
+      "sourceChannel": 0,
+      "frames": 30326,
+      "pcmSha256": "4220a4e01860d4200ee035a3db30f4850d55ec430da8a0768e4f7fa4b98cf0a2",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 189,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 2,
+      "key": 13,
+      "keyRange": [
+        13,
+        13
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        10416671,
+        10447767
+      ],
+      "sourceChannel": 0,
+      "frames": 31096,
+      "pcmSha256": "183a4a0f7ca66f81ca345f1dc28d498c9f46c6d4fece8039f99d58a5b63a2072",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 190,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 24,
+      "keyRange": [
+        0,
+        24
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3516851,
+        3527172
+      ],
+      "sourceChannel": 0,
+      "frames": 10321,
+      "pcmSha256": "dff7e3adbb05c2dc6281ee033be522497fadd385df5122765e519dee873b460b",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 191,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 25,
+      "keyRange": [
+        25,
+        25
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3552796,
+        3563109
+      ],
+      "sourceChannel": 0,
+      "frames": 10313,
+      "pcmSha256": "d204889a969c62803ff2ed7365db6c62a2dbc51f6e8e046e442018ed435b3a0d",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 192,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 26,
+      "keyRange": [
+        26,
+        26
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3589292,
+        3599681
+      ],
+      "sourceChannel": 0,
+      "frames": 10389,
+      "pcmSha256": "8e26db0c7792bcee0aab6bc717436d47900065021d2970c4c10b0d81b4714ad1",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 193,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 27,
+      "keyRange": [
+        27,
+        27
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3625034,
+        3635459
+      ],
+      "sourceChannel": 0,
+      "frames": 10425,
+      "pcmSha256": "4dbe8ffaebfdfee748dd2804a60a0021731ac68b70e3184e5ce660c908776924",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 194,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 28,
+      "keyRange": [
+        28,
+        28
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3660350,
+        3670672
+      ],
+      "sourceChannel": 0,
+      "frames": 10322,
+      "pcmSha256": "325b3bb8de57aba4efc7158910b1695ac0a238545efd8124391f63c422913082",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 195,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 29,
+      "keyRange": [
+        29,
+        29
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3695861,
+        3706198
+      ],
+      "sourceChannel": 0,
+      "frames": 10337,
+      "pcmSha256": "47832cb44d6dc0cfa76a78b4db32f56197919209d67e012c977aabac0bf538a4",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 196,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 30,
+      "keyRange": [
+        30,
+        30
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3732719,
+        3743172
+      ],
+      "sourceChannel": 0,
+      "frames": 10453,
+      "pcmSha256": "31a0dfdf1d3823241723fbf0ff40e09ac3db53b52061f029d02475af714757f3",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 197,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 31,
+      "keyRange": [
+        31,
+        31
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3768509,
+        3778869
+      ],
+      "sourceChannel": 0,
+      "frames": 10360,
+      "pcmSha256": "c25171ef43c1187b0a601fcb01abfdc6b3b94ffa9cfd458d532a60990a32df32",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 198,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 32,
+      "keyRange": [
+        32,
+        32
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3804522,
+        3814813
+      ],
+      "sourceChannel": 0,
+      "frames": 10291,
+      "pcmSha256": "c41908e0b91dfe79981e14ea2275d5f5a68f022135551b91a3ff3389eb29b681",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 199,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 33,
+      "keyRange": [
+        33,
+        33
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3841532,
+        3851903
+      ],
+      "sourceChannel": 0,
+      "frames": 10371,
+      "pcmSha256": "6b53ba8ccd0d3accbf18f67b091914fe0d2bb2dd6b967cd405daf26b150cc38d",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 200,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 34,
+      "keyRange": [
+        34,
+        34
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3877372,
+        3887714
+      ],
+      "sourceChannel": 0,
+      "frames": 10342,
+      "pcmSha256": "b2a7ed19fb818e2681ffbed0c6d4fb6f8057302f1cd435fc2b0a939bab1cd791",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 201,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 35,
+      "keyRange": [
+        35,
+        35
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3913813,
+        3924231
+      ],
+      "sourceChannel": 0,
+      "frames": 10418,
+      "pcmSha256": "c5147e936c1b1cf89954b389ca9debc1137857d9812b5a4e084a2802aa504f55",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 202,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 36,
+      "keyRange": [
+        36,
+        36
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3947914,
+        3958235
+      ],
+      "sourceChannel": 0,
+      "frames": 10321,
+      "pcmSha256": "269dfecc6dd7cd1a58190582ec2c915ad9859ee22c80df9d8852cb8ee7943602",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 203,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 37,
+      "keyRange": [
+        37,
+        37
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        3983848,
+        3994161
+      ],
+      "sourceChannel": 0,
+      "frames": 10313,
+      "pcmSha256": "8f44cd6fdfbef6a947c4b9f7603fbc745b240992c3e2bc42a19849257d273aab",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 204,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 38,
+      "keyRange": [
+        38,
+        38
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4019833,
+        4030223
+      ],
+      "sourceChannel": 0,
+      "frames": 10390,
+      "pcmSha256": "f8c682e6d40d77b996a4c0527ae9f4dae1cbacaa7911b4dea202723d85c316a3",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 205,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 39,
+      "keyRange": [
+        39,
+        39
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4056355,
+        4066781
+      ],
+      "sourceChannel": 0,
+      "frames": 10426,
+      "pcmSha256": "e2b5d2a97a1f4a698ad5959a8f01f3036e91f15db6c37de503fb3601d0a38857",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 206,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 40,
+      "keyRange": [
+        40,
+        40
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4092174,
+        4102496
+      ],
+      "sourceChannel": 0,
+      "frames": 10322,
+      "pcmSha256": "ba6f49d45f7e64e560d5d4ee9d7be9bc926931e3379aec21423b6d1b5db75b15",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 207,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 41,
+      "keyRange": [
+        41,
+        41
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4128400,
+        4138736
+      ],
+      "sourceChannel": 0,
+      "frames": 10336,
+      "pcmSha256": "13680a2ba55743e759a2dd459d87b908c4a04703c7ab80628a4b076588dcf424",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 208,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 42,
+      "keyRange": [
+        42,
+        42
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4164174,
+        4174626
+      ],
+      "sourceChannel": 0,
+      "frames": 10452,
+      "pcmSha256": "bb559499b451ca6aa252b7c01e4019d868bd99bd57b8b9bfca863842ec18eb3b",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 209,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 43,
+      "keyRange": [
+        43,
+        43
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4199672,
+        4210032
+      ],
+      "sourceChannel": 0,
+      "frames": 10360,
+      "pcmSha256": "4f5fcc52ece8f1e252f73675a2c9dadbcec31243c631a8e0eba9cf52fd11ee84",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 210,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 44,
+      "keyRange": [
+        44,
+        44
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4236572,
+        4246863
+      ],
+      "sourceChannel": 0,
+      "frames": 10291,
+      "pcmSha256": "34010edaaa6b6d65a5f55bebaa38da1325c2a73ecbb80b168dad0bae87558bb4",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 211,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 45,
+      "keyRange": [
+        45,
+        45
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4273310,
+        4283681
+      ],
+      "sourceChannel": 0,
+      "frames": 10371,
+      "pcmSha256": "db97163c5a2a24ee83f02b67ac61f9d13c9b6aca694c9f8f2a0179a262f7f1e4",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 212,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 46,
+      "keyRange": [
+        46,
+        46
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4308459,
+        4318801
+      ],
+      "sourceChannel": 0,
+      "frames": 10342,
+      "pcmSha256": "9af74b23104d123a2db5ff159a020548b940d263ac27d0db09e2c9d2ccbc0a16",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 213,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 47,
+      "keyRange": [
+        47,
+        47
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4344952,
+        4355370
+      ],
+      "sourceChannel": 0,
+      "frames": 10418,
+      "pcmSha256": "caf6f4f61fa63e2c59def1edd7f0f02c1e45b743255636781b53a04a345e604d",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 214,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 48,
+      "keyRange": [
+        48,
+        48
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4379892,
+        4390213
+      ],
+      "sourceChannel": 0,
+      "frames": 10321,
+      "pcmSha256": "174fa34d53ed5fa83f6b34ca980b55f90b36ea42a96b6b3031641b29f353f244",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 215,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 49,
+      "keyRange": [
+        49,
+        49
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4416120,
+        4426433
+      ],
+      "sourceChannel": 0,
+      "frames": 10313,
+      "pcmSha256": "49d7e0e8382cbce7b1794e9e10dc3b1c4da9915b6c90fe8c8c7915b643f87f5c",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 216,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 50,
+      "keyRange": [
+        50,
+        50
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4452468,
+        4462857
+      ],
+      "sourceChannel": 0,
+      "frames": 10389,
+      "pcmSha256": "3f96ed49d7f55fffaea7e24a1a036df9c61e4b682ccfc69fc2a9edb69b936d69",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 217,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 51,
+      "keyRange": [
+        51,
+        51
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4488288,
+        4498713
+      ],
+      "sourceChannel": 0,
+      "frames": 10425,
+      "pcmSha256": "767a657cdb7058f7a2a705d9ba8a37f826764adca7122a2051b48a6c5fb356e3",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 218,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 52,
+      "keyRange": [
+        52,
+        52
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4524241,
+        4534663
+      ],
+      "sourceChannel": 0,
+      "frames": 10422,
+      "pcmSha256": "4f7d2a2ab6dabe54774c9c232dc382bf5a63943dbcd4fe3c94fcc6d3d40879b7",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 219,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 53,
+      "keyRange": [
+        53,
+        53
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4561650,
+        4572036
+      ],
+      "sourceChannel": 0,
+      "frames": 10386,
+      "pcmSha256": "9f947612fa8068e459bfeb6bb156980501efe1b2bd04b9e56ee11102c5ea7158",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 220,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 54,
+      "keyRange": [
+        54,
+        54
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4596227,
+        4606671
+      ],
+      "sourceChannel": 0,
+      "frames": 10444,
+      "pcmSha256": "2bced575736632c493fb9313af2593e7f13a3c0af3ab8113f6ca5e8361520007",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 221,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 55,
+      "keyRange": [
+        55,
+        55
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4633152,
+        4643501
+      ],
+      "sourceChannel": 0,
+      "frames": 10349,
+      "pcmSha256": "c1d7a76509afab2fb0f984a646e423783bc8a447bbdf38de05efadfd5a2c0bcb",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 222,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 56,
+      "keyRange": [
+        56,
+        56
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4668847,
+        4679308
+      ],
+      "sourceChannel": 0,
+      "frames": 10461,
+      "pcmSha256": "b5fadcba729ad7a503869d646dd8bc37167e585a68fb210b1ff16c720cdaf89e",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 223,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 57,
+      "keyRange": [
+        57,
+        57
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4704644,
+        4715070
+      ],
+      "sourceChannel": 0,
+      "frames": 10426,
+      "pcmSha256": "ceceb7d15db3f5e7afee7bce71d7586bec9cb1f547d704df240fff804b6d1f25",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 224,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 58,
+      "keyRange": [
+        58,
+        58
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4740407,
+        4750755
+      ],
+      "sourceChannel": 0,
+      "frames": 10348,
+      "pcmSha256": "f04838aaa0deed4a92a9ba5a81db59a81547fc1495f8a89f311b34768f020b82",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 225,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 59,
+      "keyRange": [
+        59,
+        59
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4777415,
+        4787767
+      ],
+      "sourceChannel": 0,
+      "frames": 10352,
+      "pcmSha256": "1ea317deb3e20e3811ba0b99a012c0b2ec266c96c188cd62f6b15289bb17497e",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 226,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 60,
+      "keyRange": [
+        60,
+        60
+      ],
+      "source": "held-flute",
+      "sourceFrames": [
+        1200,
+        103736
+      ],
+      "sourceChannel": 0,
+      "frames": 104178,
+      "pcmSha256": "7a61793de65666cafd9cb3b64d4dd7cebc17b8f3f7da3c198377ef885faff58a",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09,
+      "transform": {
+        "source": "Game_Flute_V15_V1_slur.wav",
+        "source_sha256": "4c7dae5d49978d67c892b15bc12654062f5232d0af141027cc1cadfed5de4ce6",
+        "performance": "held flute in-game, MML V15 head",
+        "source_rate": 48000,
+        "source_channel": 0,
+        "source_frames": [
+          1200,
+          103736
+        ],
+        "midi_root": 60,
+        "original_mml_vel": 15,
+        "source_relative_semitone_up_intervals_in_seconds": [
+          [
+            0.46827896987749984,
+            0.6601835103266726
+          ],
+          [
+            0.9589912557904521,
+            1.1721521211367874
+          ],
+          [
+            1.4923619441766944,
+            1.6628112598827678
+          ]
+        ],
+        "processing": "Invert C+ playback-rate segments via 2^(1/12) time expansion and linear interpolation, keep continuous residual C attack/decay, scale to the level of a separately recorded V10 C4 attack. No generated, game-file or looped audio.",
+        "control": "flute-60-61.wav",
+        "control_sha256": "05662716d3d169a221af73490cbd5343a4791c74077b13039d8d4da7be87ae21",
+        "v15_to_v10_linear_gain": 0.44425025544518804,
+        "two_recording_control_relative_rms_error": 0.021315864296807548,
+        "output": "flute-MIDI60-performance-V10.wav",
+        "sha256": "b424d20478fbdf94cce0197c9f47d2acf8504cb48ae3f89d7c2bf93d4ef98bdf",
+        "pcm_sha256": "7a61793de65666cafd9cb3b64d4dd7cebc17b8f3f7da3c198377ef885faff58a",
+        "frames": 104178,
+        "limit": "Capture includes its key-release after approximately 2 seconds; performance after that point was not recorded.",
+        "inverse_roundtrip_relative_rms_error": 0.0009340657362468278
+      }
+    },
+    {
+      "index": 227,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 61,
+      "keyRange": [
+        61,
+        61
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4848752,
+        4859191
+      ],
+      "sourceChannel": 0,
+      "frames": 10439,
+      "pcmSha256": "f13a9c577a7f87faa34e9c1afcc9fee9b23eb57ed8b0c1f58d02b439fb1ba137",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 228,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 62,
+      "keyRange": [
+        62,
+        62
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4885566,
+        4895911
+      ],
+      "sourceChannel": 0,
+      "frames": 10345,
+      "pcmSha256": "3b8080fa0ae0155b53e1d1941c995455bcd61737853f3bba614e5fb5fc467f53",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 229,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 63,
+      "keyRange": [
+        63,
+        63
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4921396,
+        4931706
+      ],
+      "sourceChannel": 0,
+      "frames": 10310,
+      "pcmSha256": "7bf45d3464df0f6c03ec8392895454c919a8345ca125e470355345e1a4f5357c",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 230,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 64,
+      "keyRange": [
+        64,
+        64
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4957225,
+        4967540
+      ],
+      "sourceChannel": 0,
+      "frames": 10315,
+      "pcmSha256": "4958a5d7a9cd0d19d2d558eef9918c03c89002216cbe7a1a84484ed21ccf8912",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 231,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 65,
+      "keyRange": [
+        65,
+        65
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        4993092,
+        5003441
+      ],
+      "sourceChannel": 0,
+      "frames": 10349,
+      "pcmSha256": "757b4474a054c058027da74611af2dbff1426c0a91a7e831b67bb28f4a79cb20",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 232,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 66,
+      "keyRange": [
+        66,
+        66
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5028251,
+        5038537
+      ],
+      "sourceChannel": 0,
+      "frames": 10286,
+      "pcmSha256": "4b124a52767e4e06d9b42002025b1421a0807136c03d0912d9cc53bfd408d6f1",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 233,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 67,
+      "keyRange": [
+        67,
+        67
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5065023,
+        5075467
+      ],
+      "sourceChannel": 0,
+      "frames": 10444,
+      "pcmSha256": "f44aae5c43f0de3550cc425d8748c2425deb88b075e95cbc202d430bb4016d3d",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 234,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 68,
+      "keyRange": [
+        68,
+        68
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5100760,
+        5111074
+      ],
+      "sourceChannel": 0,
+      "frames": 10314,
+      "pcmSha256": "300eb227adb95e59abcb839c948e78d0f5c52c63acee2c0afba0da0620a99449",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 235,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 69,
+      "keyRange": [
+        69,
+        69
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5136486,
+        5146772
+      ],
+      "sourceChannel": 0,
+      "frames": 10286,
+      "pcmSha256": "87413140ac1b700d57467970369cc4fc0b6e9e960c8ab75a8fc3b8a9259b311a",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 236,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 70,
+      "keyRange": [
+        70,
+        70
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5172328,
+        5182759
+      ],
+      "sourceChannel": 0,
+      "frames": 10431,
+      "pcmSha256": "3c8cbf6d18d75f4c36046a6ac73d6d1b1ffd5969b21df152933a60883d8b369c",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 237,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 71,
+      "keyRange": [
+        71,
+        71
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5208453,
+        5218837
+      ],
+      "sourceChannel": 0,
+      "frames": 10384,
+      "pcmSha256": "8f07c5045cfa110f99d597c64b7f3368f85ec8f0dad3c78d35a8fb883b42e3fe",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 238,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 72,
+      "keyRange": [
+        72,
+        72
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5244136,
+        5254530
+      ],
+      "sourceChannel": 0,
+      "frames": 10394,
+      "pcmSha256": "049965fd0cc87daa8ad46b22f7a96ab65c0085474c875c9cbefafae1655c41e5",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 239,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 73,
+      "keyRange": [
+        73,
+        73
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5280013,
+        5290342
+      ],
+      "sourceChannel": 0,
+      "frames": 10329,
+      "pcmSha256": "17882380f4ebd1ef32e9fcc6e95d0c05a5fc0961d26e6d3d11fe2c7b732599c2",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 240,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 74,
+      "keyRange": [
+        74,
+        74
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5316131,
+        5326498
+      ],
+      "sourceChannel": 0,
+      "frames": 10367,
+      "pcmSha256": "aed185f7d9c2ff9319496f305e1db34382f94d00d36b9e7fd61080485f0d51a4",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 241,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 75,
+      "keyRange": [
+        75,
+        75
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5351799,
+        5362168
+      ],
+      "sourceChannel": 0,
+      "frames": 10369,
+      "pcmSha256": "c8a521b4151ac1e84990cec236f4fbbc4991048e63d00c5fa190dd500cb5190b",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 242,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 76,
+      "keyRange": [
+        76,
+        76
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5388749,
+        5399046
+      ],
+      "sourceChannel": 0,
+      "frames": 10297,
+      "pcmSha256": "0b239c0075b85e3c4ab84b415ce079005c53a2d145fbb4e323697f067288d2fc",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 243,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 77,
+      "keyRange": [
+        77,
+        77
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5424259,
+        5434597
+      ],
+      "sourceChannel": 0,
+      "frames": 10338,
+      "pcmSha256": "1603b6fbb02ec1b9f13b9201e8b616d9f8a610a7e6d79d6ba5b0d8910288a95c",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 244,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 78,
+      "keyRange": [
+        78,
+        78
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5460059,
+        5470498
+      ],
+      "sourceChannel": 0,
+      "frames": 10439,
+      "pcmSha256": "663ab7f601926d7918e80390a3d25cd0e6168dc7087951bd8314d78117f5b669",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 245,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 79,
+      "keyRange": [
+        79,
+        79
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5496855,
+        5507229
+      ],
+      "sourceChannel": 0,
+      "frames": 10374,
+      "pcmSha256": "5b6d9b6d2615d7a5a1bbf795bf17669c0197c4db1637e099e8c906df0b8b52f4",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 246,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 80,
+      "keyRange": [
+        80,
+        80
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5531770,
+        5542082
+      ],
+      "sourceChannel": 0,
+      "frames": 10312,
+      "pcmSha256": "746c4e61e9001d79fadbc006d315bf4131e4bf56af1833d3b39b054e38670fdd",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 247,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 81,
+      "keyRange": [
+        81,
+        81
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5568831,
+        5579110
+      ],
+      "sourceChannel": 0,
+      "frames": 10279,
+      "pcmSha256": "dc8b034709153b736ea77a8268ba9c5376704ddd5de21b5860b208887b79d54a",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 248,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 82,
+      "keyRange": [
+        82,
+        82
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5604533,
+        5614878
+      ],
+      "sourceChannel": 0,
+      "frames": 10345,
+      "pcmSha256": "bbfecaa0dc0211285ffff566ba800bad656641a57e4a613949587049208a6392",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 249,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 83,
+      "keyRange": [
+        83,
+        83
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5640482,
+        5650781
+      ],
+      "sourceChannel": 0,
+      "frames": 10299,
+      "pcmSha256": "f0ae9dda1319725c2b4269f6cb7e00e85478f86073a9ea87c5dfb88cd854e0ce",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 250,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 84,
+      "keyRange": [
+        84,
+        84
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5676433,
+        5686843
+      ],
+      "sourceChannel": 0,
+      "frames": 10410,
+      "pcmSha256": "29b556638b454bd59890cf547472ef4746cbc5cceda53d50b9effeedcf17c1af",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 251,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 85,
+      "keyRange": [
+        85,
+        85
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5712076,
+        5722508
+      ],
+      "sourceChannel": 0,
+      "frames": 10432,
+      "pcmSha256": "cc539d78d80b22736742434f44aae0d63880e6a963aa79f0ce205c858447ffd8",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 252,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 86,
+      "keyRange": [
+        86,
+        86
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5748922,
+        5759218
+      ],
+      "sourceChannel": 0,
+      "frames": 10296,
+      "pcmSha256": "552400cec68a189610c84bee03ba9b44c09f4399cdccd1f4d4b860fa3471e082",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 253,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 87,
+      "keyRange": [
+        87,
+        87
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5784714,
+        5795018
+      ],
+      "sourceChannel": 0,
+      "frames": 10304,
+      "pcmSha256": "e4ea2a10e268af5a474cfe125a2858537ef93a38222643ed192e89dd524506f5",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 254,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 88,
+      "keyRange": [
+        88,
+        88
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5821510,
+        5831819
+      ],
+      "sourceChannel": 0,
+      "frames": 10309,
+      "pcmSha256": "11e80612f5973d9da36568db5c79f0cff13ab871df5368db0e48d88a5d4f2516",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 255,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 89,
+      "keyRange": [
+        89,
+        89
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5857323,
+        5867603
+      ],
+      "sourceChannel": 0,
+      "frames": 10280,
+      "pcmSha256": "e1e85fb19900aad0117dc2ab4ddb09edc2ab2c23cf6fec9dc8c616e42775686b",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 256,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 90,
+      "keyRange": [
+        90,
+        90
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5893045,
+        5903333
+      ],
+      "sourceChannel": 0,
+      "frames": 10288,
+      "pcmSha256": "af3c528f5584cc711acd52b93ce30b8d7948a523f98427c04da9fff41d5e7892",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 257,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 91,
+      "keyRange": [
+        91,
+        91
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5930036,
+        5940374
+      ],
+      "sourceChannel": 0,
+      "frames": 10338,
+      "pcmSha256": "4198ce32cf7eaced6642d1f43b576fb5cb9e1601c42b7bcb6b0413dc321007e4",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 258,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 92,
+      "keyRange": [
+        92,
+        92
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        5964224,
+        5974502
+      ],
+      "sourceChannel": 0,
+      "frames": 10278,
+      "pcmSha256": "6ad708cc81fcc802a896ef6c6aeb3280f5c1eefbe5759f6aaa6ed29fb6ecd11e",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 259,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 93,
+      "keyRange": [
+        93,
+        93
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6000660,
+        6010948
+      ],
+      "sourceChannel": 0,
+      "frames": 10288,
+      "pcmSha256": "66d69683bbe0a93c72daf24f84b9d5bdfdd9f40ec0d6d3f9ebd1318a977f6147",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 260,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 94,
+      "keyRange": [
+        94,
+        94
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6036355,
+        6046658
+      ],
+      "sourceChannel": 0,
+      "frames": 10303,
+      "pcmSha256": "ab75a030f275cc376791e239dcc8fe772877c46d588f2df3c105189b811d690e",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 261,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 95,
+      "keyRange": [
+        95,
+        95
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6072787,
+        6083155
+      ],
+      "sourceChannel": 0,
+      "frames": 10368,
+      "pcmSha256": "9688982c32c62419d2cd1f358296ca6908d0b3f1ddac3c2881e4ff1a1f43e6ad",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 262,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 96,
+      "keyRange": [
+        96,
+        96
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6108327,
+        6118664
+      ],
+      "sourceChannel": 0,
+      "frames": 10337,
+      "pcmSha256": "1cb7e12f5899d475827622b3a60ebe88ab34d1eee237e7f4b7cec3434ebac4fb",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 263,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 97,
+      "keyRange": [
+        97,
+        97
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6146106,
+        6156447
+      ],
+      "sourceChannel": 0,
+      "frames": 10341,
+      "pcmSha256": "a287598f4628bbdb1753ea9bbe846b7a8e2f462623688455c64d0703736993f9",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 264,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 98,
+      "keyRange": [
+        98,
+        98
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6181180,
+        6191637
+      ],
+      "sourceChannel": 0,
+      "frames": 10457,
+      "pcmSha256": "7cac1b2f1724b04c9d0c2cc4f91d73a84c97a7b981a8d7124c62b89c8a0f28e6",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 265,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 99,
+      "keyRange": [
+        99,
+        99
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6217258,
+        6227696
+      ],
+      "sourceChannel": 0,
+      "frames": 10438,
+      "pcmSha256": "e3e5113fc840d545fcec9e0cf38ef729fce894abfadca953239e77dca3bfa6e1",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 266,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 100,
+      "keyRange": [
+        100,
+        100
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6252912,
+        6263228
+      ],
+      "sourceChannel": 0,
+      "frames": 10316,
+      "pcmSha256": "df11c905a6983179e7dbad424fc80156c8020f004714176b968512f83421c744",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 267,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 101,
+      "keyRange": [
+        101,
+        101
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6289533,
+        6299814
+      ],
+      "sourceChannel": 0,
+      "frames": 10281,
+      "pcmSha256": "f4459b3c5064032780c80512925c1adc56e60eded1462a38a1ba3aea8b027600",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 268,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 102,
+      "keyRange": [
+        102,
+        102
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6324698,
+        6334986
+      ],
+      "sourceChannel": 0,
+      "frames": 10288,
+      "pcmSha256": "7ed47962974557a43f5e50cc293a1352f64ba6afafed93da0ce49f0e0d127ced",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 269,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 103,
+      "keyRange": [
+        103,
+        103
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6360293,
+        6370632
+      ],
+      "sourceChannel": 0,
+      "frames": 10339,
+      "pcmSha256": "6511977f97c0cfd5baf463bfe90e96f1a5c3d13cab37a97445d7f34bb81cdcd2",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 270,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 104,
+      "keyRange": [
+        104,
+        104
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6395983,
+        6406261
+      ],
+      "sourceChannel": 0,
+      "frames": 10278,
+      "pcmSha256": "7ac4327ae9cf12926a2b582ff4ac6a3d7dc5deee1d2822d51a247a5b14e7776c",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 271,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 105,
+      "keyRange": [
+        105,
+        105
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6432296,
+        6442584
+      ],
+      "sourceChannel": 0,
+      "frames": 10288,
+      "pcmSha256": "a17ed383b63e3ba90076ddf844b7aca1598b5139a613eb3bbe170397c9264d93",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 272,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 106,
+      "keyRange": [
+        106,
+        106
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6468769,
+        6479175
+      ],
+      "sourceChannel": 0,
+      "frames": 10406,
+      "pcmSha256": "9196207874451493fa1da70f2e27e1c490fc2adca859c3661297f620c0b0f9b6",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 273,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 107,
+      "keyRange": [
+        107,
+        107
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6503674,
+        6514042
+      ],
+      "sourceChannel": 0,
+      "frames": 10368,
+      "pcmSha256": "bb37bbbb308161b46275b8747833308d79b3396758f907beceb9c1186a4bda6b",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 274,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 108,
+      "keyRange": [
+        108,
+        108
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6540487,
+        6550824
+      ],
+      "sourceChannel": 0,
+      "frames": 10337,
+      "pcmSha256": "eb68bfbe94127a1912c40361cc7e674157100c97c261f5c5e924c91acbf4f38a",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 275,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 109,
+      "keyRange": [
+        109,
+        109
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6576543,
+        6586895
+      ],
+      "sourceChannel": 0,
+      "frames": 10352,
+      "pcmSha256": "af452e17e80c02a2538e3837b71c10ef182287b2d64f46c8dac3f57dccbba181",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 276,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 110,
+      "keyRange": [
+        110,
+        110
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6613013,
+        6623418
+      ],
+      "sourceChannel": 0,
+      "frames": 10405,
+      "pcmSha256": "25a5e597e5cd1ca2bec28867f57594906a846226888c91b0dd3c64bd7496ff0f",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 277,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 111,
+      "keyRange": [
+        111,
+        111
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6647992,
+        6658430
+      ],
+      "sourceChannel": 0,
+      "frames": 10438,
+      "pcmSha256": "36ca87af1e9209a15b9445bd7f242e79b50a51d36f5424a73ae2e79594192adc",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 278,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 112,
+      "keyRange": [
+        112,
+        112
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6684736,
+        6695053
+      ],
+      "sourceChannel": 0,
+      "frames": 10317,
+      "pcmSha256": "0805474897fe5a6ae17512483bebe94def5ffc0c2d4cbe4b8e5bbc7796082762",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 279,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 113,
+      "keyRange": [
+        113,
+        113
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6720854,
+        6731134
+      ],
+      "sourceChannel": 0,
+      "frames": 10280,
+      "pcmSha256": "34e853cb387229cf331afca20d31894d5721c0ebc972aa09beff289b7e0ce25d",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 280,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 114,
+      "keyRange": [
+        114,
+        114
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6757331,
+        6767732
+      ],
+      "sourceChannel": 0,
+      "frames": 10401,
+      "pcmSha256": "a14767db884a13e4f216c74e404fa7e5e4fb7a01f807e44474b411ba39c3e629",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 281,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 115,
+      "keyRange": [
+        115,
+        115
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6793256,
+        6803594
+      ],
+      "sourceChannel": 0,
+      "frames": 10338,
+      "pcmSha256": "fa4245a1496a506371989427152267de28a0f187fb99faa75d2c1b5fcb9012fa",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 282,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 116,
+      "keyRange": [
+        116,
+        116
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6829205,
+        6839484
+      ],
+      "sourceChannel": 0,
+      "frames": 10279,
+      "pcmSha256": "21c026471619a36a3066197300bcf5536c4188b2afc24f4ea6f688f24661365d",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 283,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 117,
+      "keyRange": [
+        117,
+        117
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6864121,
+        6874409
+      ],
+      "sourceChannel": 0,
+      "frames": 10288,
+      "pcmSha256": "8772d513ee90cadd5bba00b4cab399a9b9449ae297442b7fa8149a24e12c8ec3",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 284,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 118,
+      "keyRange": [
+        118,
+        118
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        6900236,
+        6910539
+      ],
+      "sourceChannel": 0,
+      "frames": 10303,
+      "pcmSha256": "9a1891015128bcebe01c9939ed93f6ed1b9d9ff24fe064144183e791e93f5c38",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 285,
+      "instrument": "Flute",
+      "program": 5,
+      "bank": 0,
+      "key": 119,
+      "keyRange": [
+        119,
+        127
+      ],
+      "source": "flute",
+      "sourceFrames": [
+        7033148,
+        7043443
+      ],
+      "sourceChannel": 0,
+      "frames": 10295,
+      "pcmSha256": "502b68cff5536b891d96718c187b2701a094195ad6c07874a1d305f06bbf0654",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 286,
+      "instrument": "Piano",
+      "program": 21,
+      "bank": 0,
+      "key": 63,
+      "keyRange": [
+        0,
+        63
+      ],
+      "source": "piano",
+      "sourceFrames": [
+        3441531,
+        3472400
+      ],
+      "sourceChannel": 0,
+      "frames": 30869,
+      "pcmSha256": "649880edcaf7ac9331441414147159a7b685f297f9b47f77ef8fa20714855eba",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 287,
+      "instrument": "Piano",
+      "program": 21,
+      "bank": 0,
+      "key": 64,
+      "keyRange": [
+        64,
+        127
+      ],
+      "source": "piano",
+      "sourceFrames": [
+        3512276,
+        3543108
+      ],
+      "sourceChannel": 0,
+      "frames": 30832,
+      "pcmSha256": "a4b2dbe7127b8a9b4fbf1c4b0d0e62831c0a3401961b38e3f022b2a4904915b7",
+      "gainDb": 15.6,
+      "capturedTail": false,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 288,
+      "instrument": "Piano",
+      "program": 21,
+      "bank": 1,
+      "key": 51,
+      "keyRange": [
+        51,
+        51
+      ],
+      "source": "piano",
+      "sourceFrames": [
+        3655527,
+        3688521
+      ],
+      "sourceChannel": 0,
+      "frames": 32994,
+      "pcmSha256": "ba1bce447c7f8cef3a8d26653f47f82b9cb164b5f8b5fb0c2e4c3fbb1f5e6235",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    },
+    {
+      "index": 289,
+      "instrument": "Piano",
+      "program": 21,
+      "bank": 2,
+      "key": 52,
+      "keyRange": [
+        52,
+        52
+      ],
+      "source": "piano",
+      "sourceFrames": [
+        3800496,
+        3831880
+      ],
+      "sourceChannel": 0,
+      "frames": 31384,
+      "pcmSha256": "60dff82527aae224ec411a6bb26678d25a7bcb8142c31e927975abcefca12873",
+      "gainDb": 7.59,
+      "capturedTail": true,
+      "releaseSeconds": 0.09
+    }
+  ]
+}
